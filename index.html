@@ -1001,6 +1001,42 @@
   .pv-page img{border-radius:12px; box-shadow:0 0 0 1px var(--line);}
   .pv-page figcaption{margin-top:8px; font-size:0.86rem; color:var(--ink-soft);}
   @media (max-width:760px){ .pv-tabs{flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px;} .pv-tabs button{flex:0 0 auto;} }
+
+  /* Now working on (Home) */
+  .now-card{display:grid; grid-template-columns:1.1fr 1fr; gap:32px; align-items:center; background:var(--blush); border-radius:24px; padding:28px;}
+  .now-img img{display:block; width:100%; border-radius:14px; box-shadow:0 18px 40px rgba(100,56,67,.18); transition:transform .3s ease;}
+  .now-img:hover img{transform:translateY(-2px);}
+  .now-body .kicker{color:var(--rose-deep); font-size:0.8rem; font-weight:600; margin-bottom:8px;}
+  .now-body h2{font-family:'Fraunces', serif; font-size:clamp(1.5rem,2.6vw,1.95rem); font-weight:600; line-height:1.15; color:var(--ink); margin:0 0 12px;}
+  .now-body p{margin:0 0 18px; max-width:52ch;}
+  @media (max-width:760px){ .now-card{grid-template-columns:1fr; padding:18px; gap:18px;} }
+  /* Four main projects: 2 x 2 grid */
+  .proj-overview > .proj-grid:first-child{grid-template-columns:repeat(2,1fr);}
+  .proj-overview > .proj-grid:first-child .proj-card .ci{aspect-ratio:16/8.4;}
+  @media (max-width:600px){ .proj-overview > .proj-grid:first-child{grid-template-columns:1fr;} }
+  .proj-card[data-key="rem"] .ci img{object-position:0 0 !important;}
+  /* Agent pipeline */
+  .pipe{list-style:none; counter-reset:st; padding:0; margin:14px 0 6px; display:grid; grid-template-columns:repeat(5,1fr); gap:10px; max-width:900px;}
+  .pipe li{counter-increment:st; position:relative; background:#fff; border-radius:14px; padding:14px 14px 12px; box-shadow:0 0 0 1px var(--line);}
+  .pipe li::before{content:counter(st); display:inline-grid; place-items:center; width:24px; height:24px; border-radius:50%; background:var(--wine); color:#fff; font-size:0.78rem; font-weight:600; margin-bottom:8px;}
+  .pipe li:not(:last-child)::after{content:""; position:absolute; right:-9px; top:24px; width:8px; height:8px; border-top:2px solid var(--rose); border-right:2px solid var(--rose); transform:rotate(45deg); z-index:1;}
+  .pipe b{display:block; color:var(--wine); font-size:0.92rem; margin-bottom:4px;}
+  .pipe span{display:block; font-size:0.8rem; line-height:1.4; color:var(--ink-soft);}
+  @media (max-width:760px){ .pipe{grid-template-columns:1fr;} .pipe li:not(:last-child)::after{right:auto; left:22px; top:auto; bottom:-8px; transform:rotate(135deg);} }
+  #p-rem .pbi-figs.one{max-width:580px;}
+
+  .now-tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 12px;}
+  .now-tags span{font-size:0.78rem; font-weight:600; color:#fff; background:var(--wine); padding:4px 12px; border-radius:999px;}
+  .now-tags span + span{background:#fff; color:var(--wine);}
+  .next-step{margin:28px 0 8px; max-width:900px; background:var(--wine); color:#F6EEE8; border-radius:18px; padding:22px 24px;}
+  .ns-label{font-size:0.8rem; font-weight:600; color:#F2C9D6; margin-bottom:6px;}
+  .next-step p{margin:0 0 14px; font-size:1rem; line-height:1.6; max-width:70ch; color:#F6EEE8;}
+  .next-step b{color:#fff;}
+  .ns-flow{display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:0.82rem;}
+  .ns-flow span{padding:5px 12px; border-radius:999px; border:1px dashed rgba(255,255,255,.45); color:#E4D6CF;}
+  .ns-flow span.to{border-style:solid; background:#fff; color:var(--wine); font-weight:600;}
+  .ns-flow i{width:22px; height:2px; background:#F2C9D6; position:relative;}
+  .ns-flow i::after{content:""; position:absolute; right:-1px; top:-4px; width:8px; height:8px; border-top:2px solid #F2C9D6; border-right:2px solid #F2C9D6; transform:rotate(45deg);}
 </style>
 </head>
 <body>
@@ -1052,6 +1088,21 @@
       </div>
     </div>
 
+     <div class="block">
+      <div class="now-card">
+        <a class="now-img" href="#projects/rem" aria-label="See the remittance cost dashboard"><img src="assets/rem-01-home.jpg" alt="Home page of my remittance cost dashboard" loading="lazy" decoding="async"></a>
+        <div class="now-body">
+          <div class="kicker">What I'm working on now · Master's thesis</div>
+          <div class="now-tags"><span>Agentic AI</span><span>Power BI</span><span>World Bank data</span></div>
+          <h2>Which way of sending money home costs the least?</h2>
+          <p>My thesis looks at how international customers in South Asia and Vietnam can pay at the lowest cost. As a first step I made a Power BI dashboard on 204,469 World Bank price quotes with an agentic AI workflow, where every stage is checked before the next one starts.</p>
+          <div class="btn-row">
+            <button class="btn" data-goto="projects" data-project="rem">See the dashboard</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="block">
       <div class="feature">
         <div class="feature-body">
@@ -1083,6 +1134,7 @@
           <tr><td>Automating manual reporting</td><td>Moved manual Excel reports into Tableau dashboards on the company Data Lake (est. 60% less prep time); automated daily data assignment with VBA (50% less manual work).</td></tr>
           <tr><td>Budget control &amp; forecasting</td><td>Ran national sales contests end to end, keeping cost forecasts within 90% accuracy of approved budget.</td></tr>
           <tr><td>Working across business and IT</td><td>Defined requirements and ran UAT with IT and Regional Office teams under Agile delivery.</td></tr>
+          <tr><td>Using AI safely to work faster</td><td>Used an agentic AI workflow to produce a remittance cost dashboard, reviewing each stage against written pass criteria before approving the next.</td></tr>
           <tr><td>Building tools, not just reports</td><td>An incentive &amp; income calculator for sales agents, and a lead dashboard for a real-estate side project.</td></tr>
         </tbody>
       </table>
@@ -1120,8 +1172,8 @@
       </button>
       <div class="role-panel" id="panel-now"><div><div class="role-inner">
         
-        <ul class="bullets"><li><div class="b-cv">Pursuing a Master of Engineering in Business Informatics at Metropolia University of Applied Sciences.</div><div class="b-learn"><b>What it taught me</b>Focus on data-driven business systems, digital transformation and applied AI.</div></li><li><div class="b-cv">Continuously self-studying how to apply AI to daily productivity.</div><div class="b-learn"><b>What it taught me</b>Putting it into practice by building small tools: a lead dashboard for a friend's real-estate business and a Finnish vocabulary app for my own course.<br><button class="text-link" data-goto="projects">See the projects</button></div></li></ul>
-        <div class="chips"><span class="chip">Business Informatics</span><span class="chip">Applied AI</span><span class="chip">Self-directed learning</span><span class="chip">Prototyping tools</span></div>
+        <ul class="bullets"><li><div class="b-cv">Pursuing a Master of Engineering in Business Informatics at Metropolia University of Applied Sciences.</div><div class="b-learn"><b>What it taught me</b>Focus on data-driven business systems, digital transformation and applied AI.</div></li><li><div class="b-cv">Continuously self-studying how to apply AI to daily productivity.</div><div class="b-learn"><b>What it taught me</b>Putting it into practice by building small tools: a lead dashboard for a friend's real-estate business, a Finnish vocabulary app for my own course, and a remittance cost dashboard made with an agentic AI workflow.<br><button class="text-link" data-goto="projects">See the projects</button></div></li></ul>
+        <div class="chips"><span class="chip">Business Informatics</span><span class="chip">Agentic AI</span><span class="chip">Power BI</span><span class="chip">Applied AI</span><span class="chip">Self-directed learning</span><span class="chip">Prototyping tools</span></div>
       </div></div></div>
     </div>
 
@@ -1199,8 +1251,11 @@
         </a><a class="proj-card" href="#projects/lead" data-key="lead">
           <div class="ci"><img alt="" loading="lazy"><span class="cnum">02</span><span class="ccap"><span class="ck">Side project</span><span class="ct">Real-Estate Lead Dashboard</span></span></div>
           <div class="cb"><span class="cs">Pulls enquiries from several property websites into one view, so a realtor sees which listings and leads need attention.</span><span class="cm"><span>Interactive demo</span><span>Vercel</span></span><span class="cgo">View project</span></div>
+        </a><a class="proj-card" href="#projects/rem" data-key="rem">
+          <div class="ci"><img alt="" loading="lazy"><span class="cnum">03</span><span class="ccap"><span class="ck">Agentic AI · Power BI</span><span class="ct">Remittance Cost Dashboard</span></span></div>
+          <div class="cb"><span class="cs">How much families in 13 countries lose when money is sent home, and which route is cheapest. Made with an agentic AI workflow, checked at every stage.</span><span class="cm"><span>Agentic AI</span><span>Power BI</span><span>Thesis groundwork</span></span><span class="cgo">View project</span></div>
         </a><a class="proj-card" href="#projects/pbi" data-key="pbi">
-          <div class="ci"><img alt="" loading="lazy"><span class="cnum">03</span><span class="ccap"><span class="ck">Power BI</span><span class="ct">Power BI Sales Dashboard</span></span></div>
+          <div class="ci"><img alt="" loading="lazy"><span class="cnum">04</span><span class="ccap"><span class="ck">Power BI</span><span class="ct">Power BI Sales Dashboard</span></span></div>
           <div class="cb"><span class="cs">Orders held steady but profit almost halved. I traced it to two separate causes and what to do about each.</span><span class="cm"><span>Power BI</span><span>DAX</span><span>Root-cause analysis</span></span><span class="cgo">View project</span></div>
         </a>
       </div>
@@ -1274,8 +1329,93 @@
         <p class="project-note">The demo runs on invented sample data. No real client, property or lead information is shown, and the live tool itself stays private.</p>
       </article>
 
-      <article class="project proj-item" id="p-pbi" data-key="pbi">
+      <article class="project proj-item" id="p-rem" data-key="rem">
         <span class="project-index">Project 03</span>
+        <h3 class="project-title">Remittance Cost Dashboard: The Price of Sending Money Home</h3>
+        <div class="tags"><span class="tag">Agentic AI</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag plum">Groundwork for my master's thesis</span></div>
+        <p class="pbi-q">A family abroad sends $200 home. How much is lost on the way, and which route loses the least?</p>
+        <p>A Power BI dashboard on World Bank price data: 204,469 price quotes for sending money into 13 countries in South and Southeast Asia, from 2016 to 2025. It measures each route against the UN target of a 3% sending cost, and shows which channel, sending country and provider brings the cost closest to it.</p>
+        <p>This is the first step of my master's thesis on choosing payment methods for international customers, with South Asia and Vietnam as the case. It runs on sample data and is not the final thesis product.</p>
+        <div class="pbi-kpis" aria-label="Headline numbers">
+          <div><span>Typical cost to send $200</span><b>4.08%</b></div>
+          <div><span>Rest of the world</span><b>5.68%</b></div>
+          <div><span>Price offers under 3%</span><b>1 in 3</b></div>
+          <div><span>Lost to costs each year</span><b>≈ $8.1bn</b></div>
+        </div>
+        <p class="pbi-small">Typical = median. The $8.1bn is a rough estimate: money received by the 13 countries ($341bn) × typical cost.</p>
+        <figure class="pbi-shot pbi-home"><img class="project-thumb" src="assets/rem-01-home.jpg" alt="Home page of the remittance cost dashboard: 'The price of sending money home', with headline numbers and a contents list of six pages" loading="lazy" decoding="async"><figcaption>The dashboard's home page.</figcaption></figure>
+        <div class="pv" aria-label="Dashboard pages">
+          <div class="pv-tabs" role="tablist"><button role="tab" aria-selected="true" data-i="0">Overview</button><button role="tab" aria-selected="false" data-i="1">Channel</button><button role="tab" aria-selected="false" data-i="2">Corridor</button><button role="tab" aria-selected="false" data-i="3">Breakdown</button><button role="tab" aria-selected="false" data-i="4">Provider</button><button role="tab" aria-selected="false" data-i="5">Detail</button></div>
+          <div class="pv-stage"><figure class="pv-page on" data-i="0"><img class="project-thumb" src="assets/rem-02-overview.jpg" alt="Overview page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Are costs falling toward the 3% target?</figcaption></figure><figure class="pv-page" data-i="1"><img class="project-thumb" src="assets/rem-03-channel.jpg" alt="Channel page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Which way of sending is cheapest?</figcaption></figure><figure class="pv-page" data-i="2"><img class="project-thumb" src="assets/rem-04-corridor.jpg" alt="Corridor page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Where should the money be sent from?</figcaption></figure><figure class="pv-page" data-i="3"><img class="project-thumb" src="assets/rem-05-breakdown.jpg" alt="Breakdown page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>What is the cost made of, and what is at stake?</figcaption></figure><figure class="pv-page" data-i="4"><img class="project-thumb" src="assets/rem-06-provider.jpg" alt="Provider page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Which providers charge the least?</figcaption></figure><figure class="pv-page" data-i="5"><img class="project-thumb" src="assets/rem-07-detail.jpg" alt="Detail page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Explore every quote by date, channel and country</figcaption></figure></div>
+        </div>
+
+        <h4 class="pbi-h">How it was made: an agentic AI workflow with checkpoints</h4>
+        <p>I used an agentic BI workflow that moves from a CSV to a Power BI report in five stages. AI agents do the work at each stage, and a separate reviewer agent checks the result against a written list of pass criteria before the next stage starts, so no agent marks its own work. My part was to set what the dashboard had to answer, review and approve each stage, and check the numbers and design of the final report.</p>
+        <ol class="pipe" aria-label="Pipeline stages">
+          <li><b>Requirements</b><span>Who uses it, which decisions, the 3% target, rules for outliers</span></li>
+          <li><b>Data exploration</b><span>Profiled 204,469 rows, flagged 5,134 unusual quotes instead of dropping them</span></li>
+          <li><b>Analysis</b><span>Framed the question, built an issue tree and tested hypotheses, chose the KPIs</span></li>
+          <li><b>Dashboard spec</b><span>Every page, visual, measure and filter written down before building</span></li>
+          <li><b>Build</b><span>Generated the Power BI project (.pbip) with its data model and DAX measures</span></li>
+        </ol>
+        <p class="pbi-small">Each arrow is a checkpoint: a stage is done only when it passes review.</p>
+
+        <h4 class="pbi-h">What I found</h4>
+        <ol class="pbi-findings">
+          <li>
+            <h5>Cheaper than the rest of the world, but not at the target yet</h5>
+            <p><b>What I saw:</b> the typical cost of sending $200 fell from 4.88% in 2016 to 3.57% in 2025, and it is lower than the 5.68% elsewhere. It is still above 3%, and only about 1 in 3 price offers is under it.</p>
+            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f1-trend.jpg" alt="Typical cost of sending $200 into the focus countries, 2016 to 2025, falling from 4.88% to 3.57% against a 3% target line" loading="lazy" decoding="async"></div>
+          </li>
+          <li>
+            <h5>The gap sits in a few countries, not everywhere</h5>
+            <p><b>What I saw:</b> sending to Lao PDR or Cambodia costs about 16% and 15%, almost 13 points above the target. Vietnam is 2 points above, and in Pakistan 46% of offers are already under 3%.</p>
+            <p><b>What it means:</b> one regional average hides very different situations, so each country needs its own answer.</p>
+            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f2-gap.jpg" alt="Gap to the 3% target by country: Lao PDR 12.96 points, Cambodia 12.16, Afghanistan 5.89, Myanmar 5.22, Thailand 2.76, Vietnam 2.15" loading="lazy" decoding="async"></div>
+          </li>
+          <li>
+            <h5>How you send matters more than when you send</h5>
+            <p><b>What I saw:</b> a bank costs 7.37% against 3.77% for a money transfer operator, a gap of 3.6 points. Transfers that take 6 days or more cost 9.61%, next-day ones 3.59%. Over nine years the overall cost fell only about 1.3 points.</p>
+            <p><b>What it means:</b> a sender who picks the right channel today saves more than the market has improved in nine years.</p>
+            <div class="pbi-figs"><img class="project-thumb" src="assets/rem-f3-bank-mto.jpg" alt="Bank vs money transfer operator cost over time: banks stay around 7 to 8%, transfer operators fall toward 3%" loading="lazy" decoding="async"><img class="project-thumb" src="assets/rem-f3-speed.jpg" alt="Typical cost by speed: 3.59% next day up to 9.61% for 6 days or more" loading="lazy" decoding="async"></div>
+          </li>
+          <li>
+            <h5>Where you send from changes the price</h5>
+            <p><b>What I saw:</b> sending from Kuwait (2.44%), Bahrain (2.70%), Singapore (2.87%) or the UAE (2.94%) already beats the 3% target.</p>
+            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f4-sending.jpg" alt="Cheapest sending countries: Kuwait 2.44%, Bahrain 2.70%, Singapore 2.87%, UAE 2.94%, Malaysia 3.20%, Spain 3.31%" loading="lazy" decoding="async"></div>
+          </li>
+          <li>
+            <h5>A low fee doesn't mean a cheap transfer</h5>
+            <p><b>What I saw:</b> the visible fee is about 65% of the cost. The rest is hidden in the exchange rate, which reaches almost half the cost for Afghanistan.</p>
+            <p><b>What it means:</b> comparing fees alone can point a sender, or a business choosing a payment method, to the wrong option.</p>
+            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f5-fee-fx.jpg" alt="Visible fee vs hidden exchange-rate margin by country" loading="lazy" decoding="async"></div>
+          </li>
+        </ol>
+
+        <aside class="next-step" aria-label="Next step">
+          <div class="ns-label">Next step · A live data source</div>
+          <p>The World Bank publishes this data through an API, but this version runs on CSV exports. Next I'll connect Power Query to the API directly, so the dashboard <b>refreshes itself each quarter</b> when new prices are published.</p>
+          <div class="ns-flow" aria-hidden="true"><span>Today: CSV export</span><i></i><span class="to">Next: World Bank API → Power Query → scheduled refresh</span></div>
+        </aside>
+
+        <div class="btn-row">
+          <button class="btn small see-toggle" data-target="remMore" data-open-label="Details and next steps" data-close-label="Show less" aria-expanded="false">Details and next steps</button>
+        </div>
+        <h4 class="pbi-h detail-head">Details and next steps</h4>
+        <div class="detail" id="remMore" hidden>
+          <ul>
+            <li><strong>Data:</strong> World Bank Remittance Prices Worldwide (Q2 2016 – Q3 2025) and World Bank figures for money received per country. Costs are in % of the amount sent, for $200 and $500.</li>
+            <li><strong>Data quality:</strong> negative costs and costs above 100% are flagged and kept visible on the dashboard, not dropped silently. Medians are shown next to averages because the costs are skewed.</li>
+            <li><strong>Data model and DAX:</strong> a price table, a received-money table and a date table, with measures for typical and average cost, fee and exchange-rate share, offers under 3%, year-over-year change and gap to target.</li>
+            <li><strong>Report design:</strong> a home page with a contents list, six pages each answering one question, the 3% target line on every cost-over-time chart, and filters for country, region, provider type and channel.</li>
+            <li><strong>Next step for the thesis:</strong> narrow from countries to payment methods, comparing the cost and ease of each way a customer in these countries can pay.</li>
+          </ul>
+        </div>
+        <p class="project-note">Sample data for thesis groundwork, not a final product. Figures are typical (median) quoted prices from the World Bank survey, not actual transaction volumes.</p>
+      </article>
+
+      <article class="project proj-item" id="p-pbi" data-key="pbi">
+        <span class="project-index">Project 04</span>
         <h3 class="project-title">Power BI Sales Dashboard: Why Profit Fell</h3>
         <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data cleaning</span><span class="tag plum">Root-cause analysis</span></div>
         <p class="pbi-q">Orders held steady from July. So why did profit almost halve?</p>
