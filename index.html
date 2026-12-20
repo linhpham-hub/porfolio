@@ -1259,9 +1259,15 @@
           <div class="cb"><span class="cs">Orders held steady but profit almost halved. I traced it to two separate causes and what to do about each.</span><span class="cm"><span>Power BI</span><span>DAX</span><span>Root-cause analysis</span></span><span class="cgo">View project</span></div>
         </a>
       </div>
-      <h3 class="group-title proj-more-title">Hobby project &amp; work sample</h3>
+      <h3 class="group-title proj-more-title">Hobby projects &amp; work sample</h3>
       <div class="proj-grid">
-        <a class="proj-card" href="#projects/vocab" data-key="vocab">
+        <a class="proj-card" href="formulette.html">
+          <div class="ci"><img src="assets/fml-hero.jpg" alt="" loading="lazy"><span class="ccap"><span class="ck">Personal project · data study</span><span class="ct">Formulette by Linh (Chloe)</span></span></div>
+          <div class="cb"><span class="cs">€19 on the shelf, about €2.32 of ingredients. A tool that costs a cosmetic backwards from its INCI list and compares it with the market.</span><span class="cm"><span>Python</span><span>SQL</span><span>Open data</span></span><span class="cgo">Read the story</span></div>
+        </a><a class="proj-card" href="formulette-lab.html">
+          <div class="ci"><img src="assets/lab-poster.jpg" alt="" loading="lazy"><span class="ccap"><span class="ck">Personal project · AI agents</span><span class="ct">Formulette Lab</span></span></div>
+          <div class="cb"><span class="cs">My old minilab, run like a one-person R&amp;D business: six AI agents take one formula from first search to costing and label.</span><span class="cm"><span>AI agents</span><span>Costing</span><span>EU compliance</span></span><span class="cgo">Read the story</span></div>
+        </a><a class="proj-card" href="#projects/vocab" data-key="vocab">
           <div class="ci"><img src="assets/image-d68f6837e0.jpg" alt="" loading="lazy"><span class="ccap"><span class="ck">Hobby project</span><span class="ct">Finnish Vocabulary App</span></span></div>
           <div class="cb"><span class="cs">The study app I built for my Finnish course. I use it the most, and my classmates use it too.</span><span class="cm"><span>Live app</span><span>Vercel</span></span><span class="cgo">View project</span></div>
         </a><a class="proj-card" href="#projects/poster" data-key="poster">
@@ -1636,7 +1642,7 @@ function switchTab(tab, opts={}){
 }
 
 // Projects: card overview, one project open at a time (#projects/calc ...)
-const PROJ = [...document.querySelectorAll('.proj-card')].map(c => c.dataset.key);
+const PROJ = [...document.querySelectorAll('.proj-card[data-key]')].map(c => c.dataset.key);
 let openProj = null;
 function showProject(key){
   const tab = document.getElementById('tab-projects');

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulette Lab by Linh (Chloe): a one-person R&amp;D business with six AI agents · Pham Thi Cam Linh</title>
+<meta name="description" content="How I run a home cosmetics lab like a solo business: six AI agents for research, formulation, compliance, costing, testing and labelling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--dark:#3A2340; --moss:#6B4A73; --brown:#8A3F63; --orange:#B8677A; --orange-text:#93405F; --peach:#F4DDE4; --apricot:#F0E7F3; --sand:#BBA8C0; --line:#E0D6E3; --paper-alt:#F3EDF4; --paper:#FBF9FB; --ink:#261A2A; --ink-soft:#5B4D60;}
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:'IBM Plex Sans', sans-serif; font-size:16.5px; line-height:1.65; -webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Fraunces', serif; font-weight:500; margin:0; color:var(--dark);}
+  a{color:var(--dark); text-decoration:none; border-bottom:1px solid var(--sand);}
+  a:hover{border-bottom-color:var(--dark);}
+  img{max-width:100%; display:block;}
+  :focus-visible{outline:2px solid var(--dark); outline-offset:3px; border-radius:6px;}
+  p{margin:0 0 14px;}
+  .wrap{max-width:1040px; margin:0 auto; padding-left:28px; padding-right:28px;}
+  .narrow{max-width:700px; min-width:0;}
+
+  .topbar{position:sticky; top:0; z-index:20; background:rgba(248,249,251,.95); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);}
+  .topbar-inner{max-width:1040px; margin:0 auto; padding:14px 28px; display:flex; justify-content:space-between; align-items:center; gap:16px;}
+  .brand{font-family:'Fraunces', serif; font-size:1.05rem; color:var(--dark); border:none;}
+  .top-links{display:flex; gap:18px; font-size:0.88rem; font-weight:600;}
+  .rail{position:fixed; left:0; top:0; height:3px; background:var(--orange); width:0; z-index:30;}
+
+  header.hero{padding-top:64px; padding-bottom:40px;}
+  @media (max-width:860px){ header.hero{padding-top:28px;} }
+  .kicker{font-size:0.84rem; color:var(--orange-text); font-weight:600;}
+  .hero h1{font-size:2.6rem; line-height:1.12; margin-top:10px; max-width:20ch;}
+  .hero .lede{font-size:1.12rem; color:var(--ink-soft); max-width:58ch; margin-top:18px;}
+  .facts{display:grid; grid-template-columns:repeat(4,1fr); gap:6px; background:transparent; border:none; border-radius:6px; overflow:hidden; margin-top:36px;}
+  .fact{background:var(--dark); padding:18px 18px 16px; border-top:3px solid var(--orange);}
+  .fact b{display:block; font-family:'Fraunces', serif; font-weight:500; font-size:1.7rem; color:#fff;}
+  .fact span{font-size:0.82rem; color:#D6DDE8;}
+  @media (max-width:760px){ .facts{grid-template-columns:1fr 1fr;} .hero h1{font-size:2rem;} }
+
+  .chapters{display:grid; grid-template-columns:200px 1fr; gap:48px; padding-bottom:40px;}
+  .toc{position:sticky; top:84px; align-self:start; font-size:0.86rem;}
+  .toc ol{list-style:none; margin:0; padding:0; border-left:1px solid var(--line);}
+  .toc li a{display:block; padding:6px 0 6px 14px; margin-left:-1px; border:none; border-left:2px solid transparent; color:var(--ink-soft);}
+  .toc li a.on{border-left-color:var(--dark); color:var(--dark); font-weight:600;}
+  @media (max-width:860px){ .chapters{grid-template-columns:1fr;} .toc{display:none;} }
+  .toc-mobile{display:none;}
+  @media (max-width:860px){
+    .toc-mobile{display:flex; gap:6px; align-items:center; overflow-x:auto; position:sticky; top:53px; z-index:15; background:rgba(246,247,249,.97); border-bottom:1px solid var(--line); padding:10px 16px; scrollbar-width:none; -webkit-overflow-scrolling:touch;}
+    .toc-mobile::-webkit-scrollbar{display:none;}
+    .toc-mobile .tm-label{font-size:0.72rem; font-weight:600; color:var(--orange-text); white-space:nowrap; margin-right:2px;}
+    .toc-mobile a{flex:0 0 auto; font-size:0.8rem; white-space:nowrap; border:1px solid var(--line); border-radius:999px; padding:5px 11px; color:var(--ink-soft); background:#fff;}
+    .toc-mobile a.on{background:var(--dark); border-color:var(--dark); color:#fff;}
+    section.ch{scroll-margin-top:110px;}
+  }
+
+  section.ch{padding:44px 0; border-top:1px solid var(--line);}
+  section.ch:first-child{border-top:none; padding-top:8px;}
+  .ch-num{font-family:'Fraunces', serif; font-size:0.9rem; color:var(--orange-text);}
+  .ch h2{font-size:1.75rem; margin:4px 0 16px;}
+  .pull{font-family:'Fraunces', serif; font-style:italic; font-size:1.25rem; color:var(--dark); line-height:1.4; border-left:3px solid var(--orange); padding-left:18px; margin:22px 0 0;}
+
+  .shift{display:grid; grid-template-columns:1fr auto 1fr; gap:14px; align-items:stretch; margin-top:18px;}
+  .shift div{background:var(--paper-alt); border:1px solid var(--line); border-radius:14px; padding:16px 18px; font-size:0.94rem;}
+  .shift b{display:block; font-size:0.78rem; color:var(--brown); margin-bottom:4px;}
+  .shift .arr{background:none; border:none; display:flex; align-items:center; padding:0; color:var(--sand); font-size:1.4rem;}
+  @media (max-width:640px){ .shift{grid-template-columns:1fr;} .shift .arr{justify-content:center;} }
+
+  /* stepper */
+  .stepper{margin-top:20px; background:#fff; border:1px solid var(--line); border-radius:20px; padding:22px;}
+  .steps{display:grid; grid-template-columns:repeat(5,1fr); gap:6px;}
+  .step{font-family:inherit; background:var(--paper-alt); border:1px solid transparent; border-radius:12px; padding:10px 10px; cursor:pointer; text-align:left; color:var(--ink);}
+  .step small{display:block; font-size:0.72rem; color:var(--ink-soft);}
+  .step span{font-weight:600; font-size:0.88rem;}
+  .step:hover{border-color:var(--sand);}
+  .step.on{background:var(--dark); color:#fff;}
+  .step.on small{color:#C9D3E3;}
+  .step.done{background:var(--apricot);}
+  .step-body{display:grid; grid-template-columns:1.3fr 1fr; gap:24px; margin-top:20px; min-height:180px;}
+  .step-body h3{font-size:1.2rem; margin-bottom:8px;}
+  .step-body p{font-size:0.95rem;}
+  .who b{font-size:0.78rem; color:var(--brown); display:block; margin-bottom:8px;}
+  .teams{display:flex; flex-wrap:wrap; gap:6px;}
+  .team{font-size:0.8rem; border-radius:999px; padding:4px 11px; background:var(--paper-alt); color:var(--ink-soft); border:1px solid transparent; transition:background .2s, color .2s;}
+  .team.lit{background:var(--dark); color:#fff;}
+    .team.me{border-color:var(--orange); color:var(--orange-text);}
+  .team.me.lit{background:var(--orange-text); border-color:var(--orange-text); color:#fff;}
+  .step-nav{display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:14px; flex-wrap:wrap;}
+  .step-nav .pair{display:flex; gap:8px;}
+  .step-nav button{font-family:inherit; font-size:0.84rem; font-weight:600; background:none; border:1px solid var(--line); border-radius:999px; padding:6px 14px; cursor:pointer; color:var(--ink);}
+  .step-nav button:hover:not(:disabled){border-color:var(--brown);}
+  .step-nav button:disabled{opacity:.35; cursor:default;}
+  .step-nav #reset{background:var(--apricot); border-color:var(--apricot); color:var(--dark);}
+  .step-count{font-size:0.8rem; color:var(--ink-soft);}
+  @media (max-width:760px){ .steps{grid-template-columns:repeat(3,1fr);} .step-body{grid-template-columns:1fr;} }
+
+  /* tools */
+  .tools{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px;}
+  .tool{background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px;}
+  .tool h3{font-size:1.05rem; margin-bottom:6px;}
+  .tool p{font-size:0.9rem; color:var(--ink-soft); margin:0;}
+  .tool .num{font-family:'Fraunces', serif; color:var(--brown); font-size:0.84rem;}
+  @media (max-width:760px){ .tools{grid-template-columns:1fr;} }
+  .toggle{margin-top:18px; font-family:inherit; font-size:0.9rem; font-weight:600; background:var(--dark); color:#fff; border:none; border-radius:999px; padding:11px 20px; cursor:pointer;}
+  .toggle:hover{background:var(--orange);}
+  .embed{margin-top:16px; border:1px solid var(--line); border-radius:16px; overflow:hidden; background:#fff;}
+  .embed iframe{width:100%; height:1300px; border:none; display:block;}
+  .poster-row{display:grid; grid-template-columns:200px 1fr; gap:22px; margin-top:26px; align-items:start;}
+  .poster-row img{border-radius:10px; border:1px solid var(--line); cursor:zoom-in;}
+  @media (max-width:640px){ .poster-row{grid-template-columns:1fr;} .poster-row img{max-width:200px;} }
+  .note{font-size:0.84rem; color:var(--ink-soft);}
+
+  .aud{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:18px;}
+  .aud div{border-top:3px solid var(--dark); background:var(--paper-alt); border-radius:0 0 14px 14px; padding:14px 16px; font-size:0.92rem;}
+  .aud div:nth-child(2){border-top-color:var(--orange);}
+  .aud b{font-family:'Fraunces', serif; font-weight:500; font-size:1.05rem; display:block; margin-bottom:4px; color:var(--dark);}
+  @media (max-width:640px){ .aud{grid-template-columns:1fr;} }
+
+  .results{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px;}
+  .result{background:var(--dark); color:#D6DDE8; border-top:3px solid var(--orange); border-radius:16px; padding:18px;}
+  .result b{font-family:'Fraunces', serif; font-weight:500; font-size:2rem; color:#fff; display:block;}
+  .result span{font-size:0.88rem;}
+  @media (max-width:760px){ .results{grid-template-columns:1fr;} }
+  .take-title{font-size:1.2rem; margin:30px 0 4px;}
+  .take{list-style:none; padding:0; margin:12px 0 0; display:grid; gap:10px;}
+  .take li{display:grid; grid-template-columns:24px 1fr; gap:10px; font-size:0.96rem;}
+  .take li::before{content:""; width:10px; height:10px; margin-top:8px; border-radius:50%; background:var(--orange);}
+
+  .cta{background:var(--dark); color:#D6DDE8; margin-top:40px;}
+  .cta .inner{padding-top:56px; padding-bottom:56px; display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap;}
+  .cta h2{color:#fff; font-size:1.8rem;}
+  .cta p{margin:8px 0 0;}
+  .cta .btns{display:flex; gap:10px; flex-wrap:wrap;}
+  .cta a{display:inline-block; font-weight:600; font-size:0.92rem; border-radius:999px; padding:11px 20px; border:1px solid var(--peach);}
+  .cta a.solid:hover{background:#fff; border-color:#fff;}
+  .cta a.solid{background:var(--peach); color:var(--dark);}
+  .cta a.line{color:#fff; border-color:rgba(255,255,255,.4);}
+  .disclaimer{font-size:0.8rem; color:var(--ink-soft); padding-top:22px; padding-bottom:40px;}
+
+  .lightbox{position:fixed; inset:0; background:rgba(16,24,40,.86); display:none; align-items:center; justify-content:center; z-index:50; padding:24px; cursor:zoom-out;}
+  .lightbox.on{display:flex;}
+  .lightbox img{max-height:92vh; max-width:92vw; border-radius:10px;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} .team{transition:none;} }
+
+  .cta a.solid,.cta a.line{border-bottom-width:1px;}
+  .shot{margin:22px 0 0;} .shot img,.shot video{width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:14px; background:#fff;}
+  .shot img{cursor:zoom-in;} .shot button{all:unset; display:block; width:100%; cursor:zoom-in;} .shot button:focus-visible{outline:2px solid var(--dark); outline-offset:3px; border-radius:14px;}
+  .shot figcaption{font-size:0.84rem; color:var(--ink-soft); margin-top:8px;}
+  .hero-shot{margin-top:28px;}
+  .rule{background:var(--dark); color:#fff; border-radius:16px; padding:20px 22px; margin-top:22px; font-family:'Fraunces',serif; font-size:1.25rem; line-height:1.45;}
+  .rule small{display:block; font-family:'IBM Plex Sans',sans-serif; font-size:0.82rem; opacity:.85; margin-bottom:6px;}
+  .sum{display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:16px;} .sum div{background:var(--paper-alt); border-radius:12px; padding:12px 14px; font-size:0.84rem; color:var(--ink-soft);} .sum b{display:block; font-family:'Fraunces',serif; font-weight:500; font-size:1.3rem; color:var(--dark);}
+  @media (max-width:640px){ .sum{grid-template-columns:1fr 1fr;} }
+  .doubt{display:grid; gap:12px; margin-top:18px;} .doubt article{background:#fff; border:1px solid var(--line); border-left:3px solid var(--orange); border-radius:0 14px 14px 0; padding:16px 18px;} .doubt h3{font-size:1.1rem; margin-bottom:6px;} .doubt p{font-size:0.94rem; margin:0;} .doubt p+p{margin-top:8px;} .doubt .now{font-weight:600; color:var(--orange-text);}
+  table.plain{width:100%; border-collapse:collapse; margin-top:16px; font-size:0.92rem;} .plain th{font-size:0.8rem; color:var(--ink-soft); font-weight:600;} .plain th,.plain td{text-align:left; padding:10px 12px 10px 0; border-bottom:1px solid var(--line); vertical-align:top;} .plain td:first-child{font-weight:600;}
+  .status{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:18px;} .status div{background:var(--paper-alt); border-top:3px solid var(--dark); border-radius:0 0 14px 14px; padding:14px 18px;} .status div+div{border-top-color:var(--orange);} .status h3{font-size:1.05rem;} .status ul{margin:8px 0 0; padding-left:18px; font-size:0.92rem;} .status li{margin-bottom:6px;}
+  @media (max-width:640px){ .status{grid-template-columns:1fr;} }
+  .sib{display:block; background:var(--apricot); border:1px solid var(--line); border-radius:16px; padding:20px 22px; margin-top:26px;} .sib:hover{border-color:var(--dark);} .sib small{display:block; color:var(--orange-text); font-weight:600; font-size:0.82rem;} .sib b{font-family:'Fraunces',serif; font-weight:500; font-size:1.3rem; color:var(--dark);} .sib span{display:block; font-size:0.92rem; color:var(--ink-soft);}
+  .credits{font-size:0.84rem; color:var(--ink-soft);} .credits li{margin-bottom:6px;}
+  .disclaimer a{color:inherit;}
+  .take li{display:block; position:relative; padding-left:26px;} .take li::before{position:absolute; left:0; top:0;}
+  h3.sub{font-size:1.2rem; margin:30px 0 4px;}
+  @media (max-width:480px){ .wrap,.topbar-inner{padding-left:18px; padding-right:18px;} .steps{grid-template-columns:1fr 1fr !important;} .stepper{padding:16px;} }
+
+  .step small{font-weight:600;} .step.on small{color:#fff;}
+  .jars{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:18px 0 22px;} .jars figure{margin:0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px;} .jars svg{height:84px; display:block; margin:0 auto 8px;} .jars figcaption{font-size:0.86rem; color:var(--ink-soft); line-height:1.45;} .jars b{display:block; color:var(--dark);} .jars .later{background:none; border-style:dashed;} @media (max-width:640px){ .jars{grid-template-columns:1fr 1fr;} }
+  .who-list,.lims{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:20px;} .who-list article,.lims article{background:#fff; border:1px solid var(--line); border-top:3px solid var(--c); border-radius:0 0 14px 14px; padding:14px 16px;} .who-list h3,.lims h3{font-size:1.15rem; color:var(--c); margin-bottom:2px;} .who-list small,.know small{font-family:'IBM Plex Sans',sans-serif; font-size:0.82rem; color:var(--ink-soft); font-weight:400;} .who-list em{font-style:normal; font-weight:600; font-size:0.84rem;} .who-list p{font-size:0.9rem; margin:4px 0 0;} .who-list .q{font-family:'Fraunces',serif; font-style:italic; color:var(--dark); margin-top:8px;}
+  .lims dl{margin:6px 0 0; display:grid; grid-template-columns:68px 1fr; gap:6px 8px; font-size:0.89rem;} .lims dt{font-weight:600; font-size:0.8rem; color:var(--ink-soft); padding-top:1px;} .lims dd{margin:0;} @media (max-width:640px){ .who-list,.lims{grid-template-columns:1fr;} }
+  .lg svg{stroke:var(--m); stroke-width:1.8; fill:none; display:block;} .lg .fill{fill:var(--f); stroke:none;} .who-list .lg{float:right; margin:0 0 6px 10px;} .who-list .lg svg{height:66px; width:auto;} .lims .lg{float:right;} .lims .lg svg{height:38px; width:auto;} .lims dl{clear:both;}
+  .know td:first-child .lg{display:inline-block; width:32px; vertical-align:middle; margin-right:8px;} .know .lg svg{height:34px; width:100%;} .know td:first-child div{display:inline-block; vertical-align:middle;} .know small{display:block;} .know td:first-child{width:136px;}
+  .stack{display:flex; gap:3px; margin:18px 0 8px;} .stack div{color:#fff; padding:12px 14px; font-size:0.82rem; border-radius:4px; min-width:0;} .stack b{display:block; font-family:'Fraunces',serif; font-weight:500; font-size:1.35rem;} @media (max-width:480px){ .stack div{padding:10px 8px; font-size:0.76rem;} .stack b{font-size:1.15rem;} }
+  .cbars{display:grid; gap:9px; margin:14px 0 8px;} .c-row{display:grid; grid-template-columns:150px 1fr 44px; gap:12px; align-items:center; font-size:0.9rem; font-weight:600; line-height:1.3;} .c-row small{display:block; font-weight:400; font-size:0.78rem; color:var(--ink-soft);} .c-row b{font-family:'Fraunces',serif; font-weight:500; font-size:1.05rem; text-align:right;} .c-bar{height:18px; background:var(--paper-alt); border-radius:3px;} .c-bar i{display:block; height:100%; background:#866400; border-radius:3px;} @media (max-width:480px){ .c-row{grid-template-columns:126px 1fr 40px; gap:8px;} }
+</style>
+</head>
+<body>
+<div class="rail" id="rail"></div>
+<div class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html#home">Pham Thi Cam Linh</a>
+  <div class="top-links"><a href="index.html#projects">Portfolio</a><a href="#contact">Contact</a></div>
+</div></div>
+<nav class="toc-mobile" aria-label="Chapters"><span class="tm-label">Chapters</span><a href="#small">1 · The project</a><a href="#team">2 · Six experts</a><a href="#run">3 · Toner #1</a><a href="#cost">4 · Costing</a><a href="#know">5 · Knowledge</a><a href="#limits">6 · Limits</a></nav>
+<header class="hero wrap">
+  <div class="kicker">Personal project · Formulette Lab by Linh (Chloe) · December 2026</div>
+  <h1>My old minilab, rebuilt as a one-person R&amp;D business</h1>
+  <p class="lede">Formulette Lab takes a simple skincare formula from first search to draft label. Six AI agents do the expert work: research, formulation, compliance, costing, testing and labelling. The decisions stay with me, the way a founder runs a small company. The formulas are meant for my own skin, so each step has to be backed by a source, a calculation or a test.</p>
+  <div class="facts">
+    <div class="fact"><b>6</b><span>AI agents, each an expert in one function</span></div>
+    <div class="fact"><b>4 rounds</b><span>on the first formula, Toner #1, so far</span></div>
+    <div class="fact"><b>€4.19</b><span>calculated cost of one 30 g jar</span></div>
+    <div class="fact"><b>81%</b><span>of its ingredient cost sits in one ingredient</span></div>
+  </div>
+  <figure class="shot hero-shot"><button class="zoom" aria-label="Enlarge picture"><img src="assets/lab-path.jpg" alt="The lab overview for Toner #1. Linh leads; Webster found 5 formulas, Blenda's formula adds up to 100%, Reggie: still needs review, Penny: 2.61 euro for one jar without equipment, Tessa: not made yet, Labella: draft label ready." width="1500" height="312" loading="lazy" decoding="async"></button><figcaption>The overview of Toner #1: each agent owns one step, and I decide when it is done.</figcaption></figure>
+</header>
+<div class="wrap chapters"><nav class="toc" aria-label="Chapters"><ol><li><a href="#small">1. The project</a></li><li><a href="#team">2. Six experts</a></li><li><a href="#run">3. Toner #1</a></li><li><a href="#cost">4. Costing</a></li><li><a href="#know">5. Knowledge</a></li><li><a href="#limits">6. Limits</a></li></ol></nav><div class="narrow"><section class="ch" id="small"><div class="ch-num">Chapter 1</div><h2>An old project, a simple start</h2><p>Back in student life, I picked up a project I had left when work got busy: a small minilab at home. I have been out of the cosmetics market for a long time, so there is a lot to refresh: INCI names and what each ingredient does, EU limits, how a formula is built, and above all how to read the ingredient list of any product.</p>
+<p>I start with <strong>single-phase products</strong>, such as toner, lip balm and candles. They are simple to make, and need no mixer, emulsifier or stabiliser. In complex, multi-phase products, technique, temperature control and equipment play an important role in the final structure, so even a good formula can turn out wrong.</p>
+<div class="jars">
+  <figure><svg viewBox="0 0 90 100" aria-hidden="true"><path d="M38 12h14v14l10 9v50H28V35l10-9z" fill="none" stroke="#3A2340" stroke-width="2"/><path d="M29 46h32v38H29z" fill="#A5D3E0"/></svg><figcaption><b>Toner</b>Water phase: hydrosols, a humectant, an active and a preservative.</figcaption></figure>
+  <figure><svg viewBox="0 0 90 100" aria-hidden="true"><rect x="18" y="46" width="54" height="36" rx="5" fill="#EBD8A0" stroke="#3A2340" stroke-width="2"/><rect x="15" y="34" width="60" height="13" rx="3" fill="#fff" stroke="#3A2340" stroke-width="2"/></svg><figcaption><b>Lip balm</b>Anhydrous: waxes, butters and oils.</figcaption></figure>
+  <figure><svg viewBox="0 0 90 100" aria-hidden="true"><path d="M45 20c6 8 6 13 0 17c-6-4-6-9 0-17z" fill="#F3B992" stroke="#3A2340" stroke-width="2"/><path d="M45 37v12" stroke="#3A2340" stroke-width="2"/><rect x="20" y="40" width="50" height="44" rx="4" fill="none" stroke="#3A2340" stroke-width="2"/><rect x="22" y="50" width="46" height="32" rx="3" fill="#D0B3E6"/></svg><figcaption><b>Candle</b>Wax and fragrance load.</figcaption></figure>
+  <figure class="later"><svg viewBox="0 0 90 100" aria-hidden="true"><rect x="18" y="36" width="54" height="48" rx="6" fill="#fff" stroke="#5B4D60" stroke-width="2" stroke-dasharray="4 4"/><path d="M19 60h52" stroke="#5B4D60" stroke-width="2" stroke-dasharray="4 4"/><rect x="15" y="24" width="60" height="13" rx="3" fill="#fff" stroke="#5B4D60" stroke-width="2" stroke-dasharray="4 4"/></svg><figcaption><b>Later</b>Hair oils, then surfactant products such as shampoo and cleanser.</figcaption></figure>
+</div>
+<div class="shift">
+  <div><b>Formulette Lab, this page</b>The inside view: my own formula is known, so cost and limits can be worked out exactly.</div>
+  <div class="arr" aria-hidden="true">+</div>
+  <div><b><a href="formulette.html">Formulette</a></b>The outside view: what products on the market are made of, and what that may cost.</div>
+</div></section><section class="ch" id="team"><div class="ch-num">Chapter 2</div><h2>One business, six experts</h2><p>I treat the lab as a solo business, even though nothing is for sale. A small cosmetics company has people for research, formulation, compliance, costing, quality and labelling. I have one AI agent for each, and every agent answers one business question.</p>
+<div class="who-list"><article style="--c:#3F4DA8"><span class="lg" style="--m:#4C5CC4;--f:#B9C0EA"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><circle class="fill" cx="31" cy="38" r="23"></circle><circle cx="31" cy="38" r="23"></circle><path d="M47 55l14 18M31 27c5 6 7 9 7 13a7 7 0 0 1-14 0c0-4 2-7 7-13z"></path></g><path d="M12 91h46"></path></svg></span><h3>Webster <small>searches</small></h3><em>Research</em><p>Finds published formulas, official ingredient names and replacements, and brings back the link to every page.</p><p class="q">“What already exists?”</p></article><article style="--c:#0F7291"><span class="lg" style="--m:#1689A8;--f:#A5D3E0"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M22 60h26l10 24c1 4 0 7-4 7H16c-4 0-5-3-4-7z"></path><path d="M27 10h16M30 10v28L11 82c-2 5 1 9 6 9h36c5 0 8-4 6-9L40 38V10"></path><path class="move" d="M24 76c4-6 18-7 21-1 2 5-6 8-11 7-4-1-4-5 0-5"></path></svg></span><h3>Blenda <small>blends</small></h3><em>Formulation</em><p>Keeps the formula in percent and grams, explains each ingredient and suggests one change per round.</p><p class="q">“What should change next, and why?”</p></article><article style="--c:#2C7A3F"><span class="lg" style="--m:#369A4E;--f:#ACD6B4"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><path class="fill" d="M27 50h16v22H27z"></path><path d="M27 12h16v60H27zM27 31h16M27 50h16"></path></g><path d="M12 64v21c0 4 2 6 6 6h34c4 0 6-2 6-6V64M12 79h15M43 79h15"></path></svg></span><h3>Reggie <small>checks</small></h3><em>Compliance</em><p>Compares every INCI name and amount with the EU lists of banned and limited substances.</p><p class="q">“Is anything above a limit?”</p></article><article style="--c:#866400"><span class="lg" style="--m:#B58700;--f:#F0D27A"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><circle class="fill" cx="35" cy="38" r="15"></circle><circle cx="35" cy="38" r="15"></circle><path d="M41 32a8 8 0 1 0 0 12M26 36h10M26 40h9"></path></g><path d="M9 56h52M35 56v9M13 65h44l5 26H8zM27 78h16"></path></svg></span><h3>Penny <small>counts</small></h3><em>Costing</em><p>Runs stock, purchases and product cost: ingredients, packaging and a share of the equipment.</p><p class="q">“What does one jar really cost?”</p></article><article style="--c:#B24A12"><span class="lg" style="--m:#D65F1B;--f:#F3B992"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M9 78h52v10c0 2-1 3-3 3H12c-2 0-3-1-3-3z"></path><path d="M9 74v14c0 2 1 3 3 3h46c2 0 3-1 3-3V74"></path><g class="move"><path d="M5 66h60v8H5z"></path><path d="M27 54a8 8 0 1 1 16 0 8 8 0 0 1-16 0M35 49v5l4 2"></path></g><path d="M22 84h1M35 85h1M47 83h1"></path></svg></span><h3>Tessa <small>tests</small></h3><em>Testing</em><p>Prepares the weighing sheet, then sets the dates and questions for checking a batch.</p><p class="q">“Does it stay stable?”</p></article><article style="--c:#B02A48"><span class="lg" style="--m:#CC3556;--f:#EFABB9"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M14 50h42v28H14z"></path><path d="M27 8h16v12H27zM29 20v6c-9 3-15 8-15 17v44c0 3 1 4 4 4h34c3 0 4-1 4-4V43c0-9-6-14-15-17v-6M14 50h42M14 78h42"></path><path class="move" d="M22 60h26M22 68h16"></path></svg></span><h3>Labella <small>labels</small></h3><em>Labelling</em><p>Builds the label with the INCI list in legal order, and checks every claim on it.</p><p class="q">“May I say this?”</p></article></div>
+<p style="margin-top:18px">I am the one who decides. The agents prepare, compare and calculate. I accept or reject each change, and I choose when a step is finished.</p>
+<div class="rule"><small>How the work is divided</small>Agents plan and explain. Code calculates. Sources decide.</div></section><section class="ch" id="run"><div class="ch-num">Chapter 3</div><h2>Toner #1, from question to label</h2><p>Toner #1 is the first formula to go through all six functions. I asked for a simple toner for sensitive, dry skin. The starting point was a <a href="https://payhip.com/AJGlowNaturals/blog/glow-lab/diy-hydrating-and-calming-toner-formula" target="_blank" rel="noopener">published formula by AJ Glow Naturals</a>, and four rounds later the preservative and the chamomile hydrosol have been replaced with ones I can buy here. It is still a trial on paper: no batch has been made.</p>
+<h3 class="sub">How I work with the agents</h3>
+<figure class="shot"><video controls muted playsinline preload="none" poster="assets/lab-poster.jpg" width="1280" height="720" aria-label="Silent screen recording, 44 seconds: Linh asks Webster for a toner, accepts one change from Blenda, reads Reggie's check, asks Penny for prices, tests a label claim with Labella, and opens the usage report"><source src="assets/lab-tour.mp4" type="video/mp4"><source src="assets/lab-tour.webm" type="video/webm"></video><figcaption>44 seconds, no sound. A replay of my saved questions and the agents' real answers, with the waiting time cut. It ends with the usage report: 11 answers for this one toner.</figcaption></figure>
+<h3 class="sub">What each step produced</h3>
+<div class="stepper">
+        <div class="steps" role="tablist" aria-label="Steps" style="grid-template-columns:repeat(6,1fr)"></div>
+        <div id="panel" role="tabpanel"><div class="step-body" style="min-height:130px"><div><h3 id="s-title"></h3><p id="s-text"></p></div><div class="who"><b>Result for Toner #1</b><div id="s-side" style="font-size:.92rem"></div></div></div><div class="shot" style="margin-top:16px"><button class="zoom" aria-label="Enlarge picture"><img id="s-img" alt=""></button></div></div>
+        <div class="step-nav"><button id="reset">↺ Start again</button><span class="step-count" id="s-count"></span><div class="pair"><button id="prev">← Previous</button><button id="next">Next →</button></div></div>
+      </div></section><section class="ch" id="cost"><div class="ch-num">Chapter 4</div><h2>Costing: where the money goes</h2><p>For me, Penny is the key agent. A formula only makes sense as a product when its cost makes sense. This is also where my data analytics background comes in: the costing is built like a small data model, not like a shopping list.</p>
+<div class="stack" role="img" aria-label="One jar costs 4.19 euro: ingredients 1.61, equipment 1.58, packaging 1.00"><div style="flex:161;background:#866400"><b>€1.61</b>Ingredients</div><div style="flex:158;background:#6B4A73"><b>€1.58</b>Equipment</div><div style="flex:100;background:#93405F"><b>€1.00</b>Packaging</div></div>
+<p class="note">One 30 g jar of Toner #1: €4.19. Four jars per batch, equipment spread over an assumed 20 batches, working time not included. Prices from supplier pages in December 2026, except aloe vera juice and the jar, which I entered myself.</p>
+<h3 class="sub">Which ingredient drives the cost?</h3>
+<div class="cbars"><div class="c-row"><span>Rose water<small>70% of the formula</small></span><div class="c-bar"><i style="width:100.0%"></i></div><b>81%</b></div><div class="c-row"><span>Preservative<small>1% of the formula</small></span><div class="c-bar"><i style="width:6.5%"></i></div><b>5%</b></div><div class="c-row"><span>Aloe vera juice<small>15% of the formula</small></span><div class="c-bar"><i style="width:6.2%"></i></div><b>5%</b></div><div class="c-row"><span>Chamomile hydrosol<small>8% of the formula</small></span><div class="c-bar"><i style="width:4.8%"></i></div><b>4%</b></div><div class="c-row"><span>Glycerin<small>5% of the formula</small></span><div class="c-bar"><i style="width:3.5%"></i></div><b>3%</b></div><div class="c-row"><span>Panthenol<small>1% of the formula</small></span><div class="c-bar"><i style="width:2.7%"></i></div><b>2%</b></div></div>
+<p class="note">Share of the ingredient cost of one batch.</p>
+<p>The preservative is the most expensive material by weight, at €28.30 per 100 g. But at 1% of the formula it is only 5% of the cost. Rose water costs €6.20 per 100 g and fills 70% of the bottle, so it carries 81%. If I want a cheaper toner, that is the line to work on.</p>
+<h3 class="sub">The data rules behind it</h3>
+<ul class="take">
+  <li><strong>A missing price is never zero.</strong> The total is shown as “at least”, and the gap is named.</li>
+  <li><strong>Price and quantity are separated.</strong> When the cost changes, the report shows how much comes from the price, how much from the amount and how much from a swapped ingredient.</li>
+  <li><strong>Stock is valued at moving average cost,</strong> so one special offer does not distort the picture.</li>
+  <li><strong>Every decision keeps its numbers.</strong> The decision log stores what was chosen and why, with the cost at that moment.</li>
+</ul></section><section class="ch" id="know"><div class="ch-num">Chapter 5</div><h2>What their knowledge is built on</h2><p>My own base is my chemical engineering degree, with a major in Organic Chemistry. On top of that comes self-study, mostly out of curiosity. The agents need something more explicit: each works from its own sources, and an answer names the one it used or says that it has none.</p>
+<table class="plain know"><thead><tr><th>Agent</th><th>Main sources</th></tr></thead><tbody><tr><td style="color:#3F4DA8"><span class="lg" style="--m:#4C5CC4;--f:#B9C0EA"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><circle class="fill" cx="31" cy="38" r="23"></circle><circle cx="31" cy="38" r="23"></circle><path d="M47 55l14 18M31 27c5 6 7 9 7 13a7 7 0 0 1-14 0c0-4 2-7 7-13z"></path></g><path d="M12 91h46"></path></svg></span><div>Webster<small>searches</small></div></td><td>She holds no rules of her own. She reads web pages and supplier pages when I ask, and compares each name with CosIng, the EU ingredient database.</td></tr><tr><td style="color:#0F7291"><span class="lg" style="--m:#1689A8;--f:#A5D3E0"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M22 60h26l10 24c1 4 0 7-4 7H16c-4 0-5-3-4-7z"></path><path d="M27 10h16M30 10v28L11 82c-2 5 1 9 6 9h36c5 0 8-4 6-9L40 38V10"></path><path class="move" d="M24 76c4-6 18-7 21-1 2 5-6 8-11 7-4-1-4-5 0-5"></path></svg></span><div>Blenda<small>blends</small></div></td><td>My organic chemistry background, peer-reviewed studies on preservation and humectants, and raw material data sheets.</td></tr><tr><td style="color:#2C7A3F"><span class="lg" style="--m:#369A4E;--f:#ACD6B4"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><path class="fill" d="M27 50h16v22H27z"></path><path d="M27 12h16v60H27zM27 31h16M27 50h16"></path></g><path d="M12 64v21c0 4 2 6 6 6h34c4 0 6-2 6-6V64M12 79h15M43 79h15"></path></svg></span><div>Reggie<small>checks</small></div></td><td>Regulation (EC) No 1223/2009 with Annexes II to VI, and Tukes, the Finnish authority.</td></tr><tr><td style="color:#866400"><span class="lg" style="--m:#B58700;--f:#F0D27A"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><circle class="fill" cx="35" cy="38" r="15"></circle><circle cx="35" cy="38" r="15"></circle><path d="M41 32a8 8 0 1 0 0 12M26 36h10M26 40h9"></path></g><path d="M9 56h52M35 56v9M13 65h44l5 26H8zM27 78h16"></path></svg></span><div>Penny<small>counts</small></div></td><td>IAS 2 for stock value, standard costing for variances, and price pages of the suppliers.</td></tr><tr><td style="color:#B24A12"><span class="lg" style="--m:#D65F1B;--f:#F3B992"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M9 78h52v10c0 2-1 3-3 3H12c-2 0-3-1-3-3z"></path><path d="M9 74v14c0 2 1 3 3 3h46c2 0 3-1 3-3V74"></path><g class="move"><path d="M5 66h60v8H5z"></path><path d="M27 54a8 8 0 1 1 16 0 8 8 0 0 1-16 0M35 49v5l4 2"></path></g><path d="M22 84h1M35 85h1M47 83h1"></path></svg></span><div>Tessa<small>tests</small></div></td><td>FDA guidance on microbiology and shelf life, dermatology associations, and stability test practice from the industry.</td></tr><tr><td style="color:#B02A48"><span class="lg" style="--m:#CC3556;--f:#EFABB9"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M14 50h42v28H14z"></path><path d="M27 8h16v12H27zM29 20v6c-9 3-15 8-15 17v44c0 3 1 4 4 4h34c3 0 4-1 4-4V43c0-9-6-14-15-17v-6M14 50h42M14 78h42"></path><path class="move" d="M22 60h26M22 68h16"></path></svg></span><div>Labella<small>labels</small></div></td><td>EU label rules (Article 19 of the same regulation) and the EU criteria for cosmetic claims, Regulation (EU) No 655/2013.</td></tr></tbody></table>
+<p style="margin-top:18px">The knowledge is meant to grow. When Blenda studies a new topic, code checks that the quoted sentence is really on the page, and then the new rule waits for my yes or no.</p></section><section class="ch" id="limits"><div class="ch-num">Chapter 6</div><h2>Their limits, and what I do about them</h2><p>An agent that hides its limits is a risk. So each one has its limits written down, with the reason and what I do about it.</p>
+<div class="lims"><article style="--c:#3F4DA8"><span class="lg" style="--m:#4C5CC4;--f:#B9C0EA"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><circle class="fill" cx="31" cy="38" r="23"></circle><circle cx="31" cy="38" r="23"></circle><path d="M47 55l14 18M31 27c5 6 7 9 7 13a7 7 0 0 1-14 0c0-4 2-7 7-13z"></path></g><path d="M12 91h46"></path></svg></span><h3>Webster</h3><dl><dt>Limit</dt><dd>Finds formulas, but cannot judge if they are good.</dd><dt>Reason</dt><dd>Many published formulas have no test results behind them.</dd><dt>Solution</dt><dd>I compare several, and code keeps an amount only if it is on the page she opened.</dd></dl></article><article style="--c:#0F7291"><span class="lg" style="--m:#1689A8;--f:#A5D3E0"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M22 60h26l10 24c1 4 0 7-4 7H16c-4 0-5-3-4-7z"></path><path d="M27 10h16M30 10v28L11 82c-2 5 1 9 6 9h36c5 0 8-4 6-9L40 38V10"></path><path class="move" d="M24 76c4-6 18-7 21-1 2 5-6 8-11 7-4-1-4-5 0-5"></path></svg></span><h3>Blenda</h3><dl><dt>Limit</dt><dd>Cannot feel or smell a product.</dd><dt>Reason</dt><dd>She reasons from sources, not from experience.</dd><dt>Solution</dt><dd>One change per round, so that I can see what caused a difference.</dd></dl></article><article style="--c:#2C7A3F"><span class="lg" style="--m:#369A4E;--f:#ACD6B4"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><path class="fill" d="M27 50h16v22H27z"></path><path d="M27 12h16v60H27zM27 31h16M27 50h16"></path></g><path d="M12 64v21c0 4 2 6 6 6h34c4 0 6-2 6-6V64M12 79h15M43 79h15"></path></svg></span><h3>Reggie</h3><dl><dt>Limit</dt><dd>Her best result is “needs review”.</dd><dt>Reason</dt><dd>Comparing names and amounts with the law is not a safety assessment. Fragrance standards (IFRA) are not read yet.</dd><dt>Solution</dt><dd>I will measure the pH of every batch, and leave perfume out until those standards are covered.</dd></dl></article><article style="--c:#866400"><span class="lg" style="--m:#B58700;--f:#F0D27A"><svg viewBox="0 0 70 92" aria-hidden="true"><g class="move"><circle class="fill" cx="35" cy="38" r="15"></circle><circle cx="35" cy="38" r="15"></circle><path d="M41 32a8 8 0 1 0 0 12M26 36h10M26 40h9"></path></g><path d="M9 56h52M35 56v9M13 65h44l5 26H8zM27 78h16"></path></svg></span><h3>Penny</h3><dl><dt>Limit</dt><dd>The cost is only as good as the prices.</dd><dt>Reason</dt><dd>Some prices are missing, and the life of the equipment is an assumption.</dd><dt>Solution</dt><dd>I replace assumptions with receipts once I buy.</dd></dl></article><article style="--c:#B24A12"><span class="lg" style="--m:#D65F1B;--f:#F3B992"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M9 78h52v10c0 2-1 3-3 3H12c-2 0-3-1-3-3z"></path><path d="M9 74v14c0 2 1 3 3 3h46c2 0 3-1 3-3V74"></path><g class="move"><path d="M5 66h60v8H5z"></path><path d="M27 54a8 8 0 1 1 16 0 8 8 0 0 1-16 0M35 49v5l4 2"></path></g><path d="M22 84h1M35 85h1M47 83h1"></path></svg></span><h3>Tessa</h3><dl><dt>Limit</dt><dd>Has the most left to learn.</dd><dt>Reason</dt><dd>Part of her knowledge still rests on home-making sites.</dd><dt>Solution</dt><dd>I am updating her with studies and official guidance, one product type at a time.</dd></dl></article><article style="--c:#B02A48"><span class="lg" style="--m:#CC3556;--f:#EFABB9"><svg viewBox="0 0 70 92" aria-hidden="true"><path class="fill" d="M14 50h42v28H14z"></path><path d="M27 8h16v12H27zM29 20v6c-9 3-15 8-15 17v44c0 3 1 4 4 4h34c3 0 4-1 4-4V43c0-9-6-14-15-17v-6M14 50h42M14 78h42"></path><path class="move" d="M22 60h26M22 68h16"></path></svg></span><h3>Labella</h3><dl><dt>Limit</dt><dd>Knows only the claims she has a rule for.</dd><dt>Reason</dt><dd>Marketing language keeps changing.</dd><dt>Solution</dt><dd>A claim without a rule is never passed. I rewrite it in plain words.</dd></dl></article></div>
+<p style="margin-top:18px">One limit holds for all of them: a web search never contains my formula, and a question about the formula is answered without web access.</p>
+<a class="sib" href="formulette.html"><small>The other half of the story</small><b>Formulette →</b><span>€19 on the shelf, about €2.32 of ingredients: costing a product from its INCI list alone.</span></a>
+<!-- PHOTO PLACE: when Linh (Chloe) has made a first real batch, add her own photos here. No stock or AI pictures. --></section></div></div>
+<div class="cta" id="contact"><div class="wrap inner">
+  <div><h2>Want to hear more?</h2><p>I'm Linh, a data &amp; reporting specialist based in Helsinki, open to roles in Finland.</p></div>
+  <div class="btns">
+    <a class="solid" href="mailto:ptclinh101194@gmail.com?subject=Formulette%20Lab">Email me</a>
+    <a class="line" href="https://www.linkedin.com/in/linh-pham-a63b851b9/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="line" href="index.html#projects">Full portfolio</a>
+  </div>
+</div></div>
+<div class="wrap disclaimer">A private hobby lab for my own use. Nothing is for sale, nothing has been tested for safety, and nothing here is advice or a recipe for others. I directed the project and made the decisions; AI agents wrote the code and answer the questions. Toner #1 is adapted from a formula published by AJ Glow Naturals. Ingredient names: CosIng, European Commission. The name Formulette, its logo and design: © 2026 Linh (Chloe) Pham, all rights reserved.</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Enlarged picture"><img alt=""></div>
+<script>
+const STEPS = [
+ {n:"Webster", k:"Search", c:"#3F4DA8", t:"Webster searches", d:"She collects published toner formulas and counts what they have in common, so the first choice does not rest on a single page.", s:"5 toner formulas to compare. Witch hazel appears in 3 of them.", i:"assets/lab-1-webster.jpg", a:"Webster's page: witch hazel is in 3 of 5 toners; rose water, aloe, glycerin and a preservative in 2 of 5."},
+ {n:"Blenda", k:"Blend", c:"#0F7291", t:"Blenda blends", d:"The formula in percent and grams, by phase, with the INCI name and function of each ingredient.", s:"6 ingredients: 98% water phase, 1% panthenol, 1% preservative.", i:"assets/lab-2-blenda.jpg", a:"Toner #1: rose water 70%, aloe vera juice 15%, glycerin 5%, chamomile hydrosol 8%, panthenol 1%, preservative 1%, with grams and cost."},
+ {n:"Reggie", k:"Check", c:"#2C7A3F", t:"Reggie checks", d:"The preservative is a blend, so she splits it into its parts and checks each one against its own limit.", s:"Nothing above a limit she has read. Still open: the pH, which has to be measured.", i:"assets/lab-3-reggie.jpg", a:"Reggie's check: benzyl alcohol 0.85 to 0.89% against a limit of 1.0%. Result: needs review."},
+ {n:"Penny", k:"Cost", c:"#866400", t:"Penny counts", d:"A cost sheet for the batch and for one jar, line by line, with packaging and a share of the equipment.", s:"€4.19 for one jar: €1.61 ingredients, €1.00 packaging, €1.58 equipment.", i:"assets/lab-4-penny.jpg", a:"Penny's cost sheet for Toner #1: 4.19 euro for one 30 gram jar."},
+ {n:"Tessa", k:"Test", c:"#B24A12", t:"Tessa prepares the test", d:"A weighing sheet with the order of work and safety notes. After a batch is made, the same questions come back on set dates.", s:"Sheet ready for 120 g, four jars. No batch made yet.", i:"assets/lab-5-tessa.jpg", a:"Tessa's preparation sheet for Toner #1 with safety notes and weights."},
+ {n:"Labella", k:"Label", c:"#B02A48", t:"Labella labels", d:"INCI names from most to least, the preservative listed by its parts, and room for batch number and date.", s:"Draft label, 60 × 40 mm. “Heals sensitive skin” is refused: that is a medical claim.", i:"assets/lab-6-labella.jpg", a:"A draft label for Toner #1 with its INCI list."}
+];
+const $ = s => document.querySelector(s);
+const tabs = $(".steps");
+STEPS.forEach((s,i)=>{ const b=document.createElement("button"); b.className="step"; b.setAttribute("role","tab"); b.id="tab"+i; b.setAttribute("aria-controls","panel"); b.innerHTML=`<small>${s.n||"Step "+(i+1)}</small><span>${s.k}</span>`; b.onclick=()=>setStep(i); tabs.append(b); });
+let cur=0;
+function setStep(i){
+  cur=i; const s=STEPS[i];
+  [...tabs.children].forEach((b,j)=>{ b.classList.toggle("on",j===i); b.classList.toggle("done",j<i); b.setAttribute("aria-selected",j===i); if(s.c) b.style.background = j===i ? s.c : ""; });
+  $("#s-title").textContent=s.t; $("#s-text").textContent=s.d; $("#s-side").innerHTML=s.s; $("#panel").setAttribute("aria-labelledby","tab"+i);
+  const im=$("#s-img"); if(im){ im.hidden=!s.i; if(s.i){ im.src=s.i; im.alt=s.a; } }
+  $("#s-count").textContent=`Step ${i+1} of ${STEPS.length}`;
+  $("#prev").disabled=$("#reset").disabled=i===0; $("#next").disabled=i===STEPS.length-1;
+}
+$("#prev").onclick=()=>setStep(Math.max(0,cur-1)); $("#next").onclick=()=>setStep(Math.min(STEPS.length-1,cur+1)); $("#reset").onclick=()=>setStep(0); setStep(0);
+const lb=$("#lightbox"); let back=null;
+document.querySelectorAll("button.zoom").forEach(b=>b.onclick=()=>{ const i=b.querySelector("img"); lb.querySelector("img").src=i.src; lb.querySelector("img").alt=i.alt; lb.classList.add("on"); back=b; });
+const shut=()=>{ if(lb.classList.contains("on")){ lb.classList.remove("on"); back&&back.focus(); } };
+lb.onclick=shut; document.addEventListener("keydown",e=>{ if(e.key==="Escape") shut(); });
+const rail=$("#rail"), links=[...document.querySelectorAll(".toc a")], mlinks=[...document.querySelectorAll(".toc-mobile a")], secs=links.map(a=>$(a.getAttribute("href")));
+function onScroll(){
+  const h=document.documentElement; rail.style.width=(h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100)+"%";
+  let idx=0; secs.forEach((s,i)=>{ if(s.getBoundingClientRect().top<140) idx=i; });
+  links.forEach((a,i)=>a.classList.toggle("on",i===idx));
+  mlinks.forEach((a,i)=>{ const on=i===idx; if(on&&!a.classList.contains("on")){ const bar=a.parentElement; bar.scrollTo({left:a.offsetLeft-bar.clientWidth/2+a.offsetWidth/2}); } a.classList.toggle("on",on); });
+}
+document.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+</script>
+</body>
+</html>
