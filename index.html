@@ -1037,6 +1037,70 @@
   .ns-flow span.to{border-style:solid; background:#fff; color:var(--wine); font-weight:600;}
   .ns-flow i{width:22px; height:2px; background:#F2C9D6; position:relative;}
   .ns-flow i::after{content:""; position:absolute; right:-1px; top:-4px; width:8px; height:8px; border-top:2px solid #F2C9D6; border-right:2px solid #F2C9D6; transform:rotate(45deg);}
+
+  /* ---------- Projects 2026-12-21: two case studies, three dashboards, hobbies ---------- */
+  .proj-first-title{margin:0 0 14px;} .proj-overview > .proj-two{grid-template-columns:repeat(2,1fr);} .proj-two .proj-card .ci{aspect-ratio:16/9.4;} .proj-two .proj-card .ccap .ct{font-size:1.5rem;} @media (max-width:600px){ .proj-overview > .proj-two{grid-template-columns:1fr;} .proj-two .proj-card .ccap .ct{font-size:1.28rem;} }
+  .tbr{background:#FFE9A8; color:#5A4300 !important; font-weight:600; border-radius:6px; padding:2px 8px;}
+  .rmc{background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; margin:12px 0 6px; max-width:760px;} .rmc svg{width:100%; height:auto;} .rmc svg text{font-family:'IBM Plex Sans',sans-serif;} .rmc .wide{display:block;} .rmc .tall{display:none;} @media (max-width:560px){ .rmc{padding:12px;} .rmc .wide{display:none;} .rmc .tall{display:block;} }
+  .lg2{display:flex; gap:18px; font-size:0.84rem; margin-bottom:10px;} .lg2 i{display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px;} .crs{display:grid; gap:7px;} .cr{display:grid; grid-template-columns:100px 1fr 48px; gap:10px; align-items:center; font-size:0.86rem;} .cr small{display:block; font-size:0.74rem; color:#66574F;} .cr > b{text-align:right; color:var(--ink);} .rmc .cb{display:flex; gap:2px; height:18px;} .rmc .cb i{background:#2873AC; border-radius:2px;} .rmc .cb u{background:#C2183C; border-radius:2px;} .rmc .few .cb{opacity:.4;}
+  .rmc.two{background:none; border:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px;} .rmc.two > div{background:#E4EEF5; border-radius:14px; padding:14px 16px;} .rmc.two > .hi{background:#FBE0E5;} .rmc.two b{display:block; color:var(--ink); font-size:0.92rem;} .rmc.two strong{display:block; font-family:'Fraunces',serif; font-weight:600; font-size:clamp(1.7rem,6vw,2.5rem); line-height:1.15; color:#22303F;} .rmc.two dl{display:grid; grid-template-columns:1fr auto; gap:3px 8px; margin:8px 0 0; font-size:0.86rem;} .rmc.two dd{margin:0; font-weight:600;}
+  .pbi-findings{grid-template-columns:minmax(0,1fr);} .rmc.two{grid-template-columns:repeat(2,minmax(0,1fr));}
+  @media (max-width:420px){ .rmc.two{grid-template-columns:1fr !important;} }
+  @media (max-width:560px){ .rmc.two{gap:8px;} .rmc.two > div{padding:12px 10px;} .rmc.two dl{font-size:0.8rem; gap:3px 4px;} }
+  .rm-adv{margin:10px 0 0; padding-left:22px; max-width:66ch;} .rm-adv li{margin-bottom:8px;} .rm-not{max-width:76ch; font-size:0.94rem;}
+  .rm-made{display:block; margin-top:22px; background:#2A1B2E; color:#E6DCE9; border:0; border-radius:18px; padding:20px 22px;} .rm-made span{display:block; color:#F4B5C6; font-size:0.86rem; font-weight:600;} .rm-made b{display:block; font-family:'Fraunces',serif; font-weight:500; font-size:1.3rem; line-height:1.25; color:#fff; margin:2px 0 8px;} .rm-made i{font-style:normal; font-weight:600; font-size:0.92rem;} .rm-made:hover{background:var(--wine);}
+
+  /* ---------- 2026-12-21 rework ---------- */
+  .hero-stats a{display:block; text-decoration:none; padding:20px 20px 22px; border-radius:18px; color:var(--night); position:relative; overflow:hidden; transition:transform .2s;} .hero-stats a:hover{transform:translateY(-3px);}
+  .hero-stats a:nth-child(1){background:#F3C9D5;} .hero-stats a:nth-child(2){background:#DCCBEC;} .hero-stats a:nth-child(3){background:#EBB8C6;} .hero-stats a:nth-child(4){background:#CDB6E0;}
+  .hero-stats a b{display:block; font-family:'Fraunces',serif; font-weight:600; font-size:2.3rem; line-height:1.1; letter-spacing:-0.02em; color:var(--night);} .hero-stats a span{display:block; margin-top:6px; font-size:0.8rem; line-height:1.4; color:rgba(42,28,39,.75); max-width:24ch;} .hero-stats a i{display:block; margin-top:10px; font-style:normal; font-size:0.8rem; font-weight:600; color:var(--wine);}
+  .kicker-h{font-size:0.8rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--rose-deep); margin:0 0 4px;}
+  .can{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:20px;} .can article{background:var(--card); border-radius:20px; box-shadow:0 0 0 1px var(--line); padding:22px; display:flex; flex-direction:column;}
+  .can-n{font-family:'Fraunces',serif; font-weight:600; font-size:2rem; color:var(--rose); line-height:1;} .can h3{font-family:'Fraunces',serif; font-size:1.25rem; margin:8px 0 6px;} .can p{font-size:0.92rem; color:var(--ink-soft); margin:0 0 14px; flex:1;}
+  .pls{display:grid; gap:8px;} .pl{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); border-radius:12px; padding:6px; background:var(--paper-alt); font-size:0.88rem; font-weight:600;} .pl:hover{background:var(--blush);} .pl img{width:64px; height:40px; object-fit:cover; object-position:top left; border-radius:8px;} .pl span:after{content:" →"; color:var(--rose-deep);}
+  .fit3 td.see{white-space:normal;} .fit3 td.see a{display:inline-block; margin:0 8px 4px 0; font-size:0.86rem; font-weight:600; color:var(--wine); border-bottom:1px solid var(--rose-soft); text-decoration:none;}
+  @media (max-width:900px){ .can{grid-template-columns:1fr;} .fit3 thead{display:none;} .fit3 tr{display:block; border-bottom:1px solid var(--line); padding:12px 0;} .fit3 td{display:block; border:0; padding:2px 0;} .fit3 td:first-child{font-weight:600;} }
+  .role-context{display:block; margin-top:5px; font-size:0.8rem; color:var(--ink-soft);} .role-context b{display:inline-block; font-size:0.72rem; font-weight:600; color:#fff; background:var(--plum-rose); border-radius:6px; padding:1px 8px; margin-right:6px;}
+  .role-grid{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:24px; align-items:start;} .role-grid .bullets > li{display:block;}
+  .take{background:var(--rc, var(--blush)); border-radius:16px; padding:16px 18px;} .take > b{display:block; font-size:0.76rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--wine);} .take p{font-family:'Fraunces',serif; font-size:1.05rem; line-height:1.45; margin:6px 0 0; color:var(--night);} .take .conf{font-family:'IBM Plex Sans',sans-serif; font-size:0.8rem; color:var(--ink-soft); margin-top:10px;}
+  .see-it{margin-top:12px; display:flex; flex-wrap:wrap; gap:6px; align-items:center;} .see-it small{width:100%; font-size:0.74rem; font-weight:600; color:var(--ink-soft);} .see-it a{font-size:0.84rem; font-weight:600; text-decoration:none; color:var(--night); background:#fff; border-radius:999px; padding:4px 11px;} .see-it a:hover{background:var(--night); color:#fff;}
+  .role[data-role="now"]{--rc:#EFE3F5; --rb:#2A1C27;} .role[data-role="sunlife"]{--rc:#F3C9D5; --rb:#643843;} .role[data-role="csc"]{--rc:#DCCBEC; --rb:#6B4A63;} .role[data-role="dmtm"]{--rc:#EBB8C6; --rb:#85586F;} .role[data-role="dally"]{--rc:#E4D6EE; --rb:#AC7D88;}
+  .role{border-left:6px solid var(--rb);} .role.open .role-head{background:linear-gradient(90deg, var(--rc), transparent 70%);}
+  @media (max-width:760px){ .role-grid{grid-template-columns:1fr;} }
+  .proj-card .ci{background:var(--cc, var(--night));} .proj-card .ci::before{background:linear-gradient(150deg, rgba(255,255,255,.06), transparent 60%);} .proj-card .ci::after{background:linear-gradient(to top, var(--cc, #2A1C27) 0%, color-mix(in srgb, var(--cc, #2A1C27) 70%, transparent) 36%, transparent 68%);}
+  .proj-card .ci img{filter:none;} .proj-card{box-shadow:0 0 0 1px var(--line);} .proj-card:hover{box-shadow:0 0 0 2px var(--cc, var(--mauve)), 0 22px 40px rgba(42,28,39,.14);}
+  .skill-cards .sk.sk-ai{grid-column:span 2 !important; background:#2A1C27 !important; color:#E9DCE6; box-shadow:none !important;} .skill-cards .sk.sk-ai::before{background:var(--rose) !important;} .sk-ai h3{color:#fff !important;} .sk-ai p{color:#E9DCE6;} .sk-ai a{color:#F7C6D6;} .skill-cards .sk.sk-ai h3{color:#fff !important;} .skill-cards .sk.sk-ai p,.skill-cards .sk.sk-ai li,.skill-cards .sk.sk-ai .sk-list{color:#E9DCE6 !important;} .sk-ai .sk-list a{color:#F7C6D6 !important;} .sk-list{margin:10px 0 12px; padding-left:18px; font-size:0.92rem;} .sk-list li{margin-bottom:6px;} .sk-list b{color:#fff;} .sk-ai .sk-chips li{background:rgba(255,255,255,.1); color:#fff; border-color:rgba(255,255,255,.2);}
+  @media (max-width:760px){ .skill-cards .sk.sk-ai{grid-column:auto !important;} }
+
+  .proof{font-size:0.88rem; margin:0; padding-top:12px; border-top:1px solid var(--line);} .proof b{display:block; font-size:0.74rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--rose-deep); margin-bottom:4px;} .proof a{font-weight:600; color:var(--wine); text-decoration:none; border-bottom:1px solid var(--rose-soft);}
+  .habits{list-style:none; counter-reset:h; margin:20px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:2px solid var(--night);} .habits li{counter-increment:h; padding:18px 18px 4px 0;} .habits li + li{padding-left:18px; border-left:1px solid var(--line);}
+  .habits li:before{content:counter(h, decimal-leading-zero); display:block; font-family:'Fraunces',serif; font-size:1.6rem; color:var(--rose); line-height:1;} .habits b{display:block; font-family:'Fraunces',serif; font-weight:600; font-size:1.12rem; margin:8px 0 6px; color:var(--night);} .habits span{font-size:0.9rem; color:var(--ink-soft);}
+  @media (max-width:860px){ .habits{grid-template-columns:1fr 1fr; row-gap:10px;} .habits li:nth-child(3){padding-left:0; border-left:0;} } @media (max-width:520px){ .habits{grid-template-columns:1fr;} .habits li,.habits li + li{padding:14px 0 4px; border-left:0; border-bottom:1px solid var(--line);} }
+
+  .bring{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:20px;} .bring article{background:var(--card); border-radius:16px; box-shadow:0 0 0 1px var(--line); padding:16px; display:flex; flex-direction:column;}
+  .bring h3{font-family:'Fraunces',serif; font-weight:600; font-size:1.02rem; line-height:1.25; margin:0 0 6px; color:var(--night);} .bring p{font-size:0.88rem; line-height:1.45; color:var(--ink-soft); margin:0 0 10px; flex:1;}
+  .bring .see{display:flex; flex-wrap:wrap; gap:4px 10px;} .bring .see a{font-size:0.8rem; font-weight:600; color:var(--wine); text-decoration:none; border-bottom:1px solid var(--rose-soft);}
+  @media (max-width:900px){ .bring{grid-template-columns:1fr 1fr;} } @media (max-width:520px){ .bring{grid-template-columns:1fr;} }
+  .alongside{margin-top:22px; background:var(--night); color:#E9DCE6; border-radius:18px; padding:20px 22px;} .al-head span{font-size:0.74rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#F7C6D6;}
+  .al-head h4{font-family:'Fraunces',serif; font-weight:600; font-size:1.3rem; color:#fff; margin:2px 0 6px;} .al-head p{font-size:0.92rem; color:#D9C8D6; margin:0 0 12px; max-width:60ch;}
+  .alongside .bullets{border-top-color:rgba(255,255,255,.15);} .alongside .bullets > li{border-bottom-color:rgba(255,255,255,.12); color:#E9DCE6;} .alongside .b-cv a{color:#F7C6D6;} .alongside .take{--rc:#3B2836; } .alongside .take > b{color:#F7C6D6;} .alongside .take p{color:#fff;} .alongside .see-it small{color:#D9C8D6;}
+
+  .can.band3{gap:0; background:var(--night); border-radius:24px; padding:8px; overflow:hidden;} .band3 article{background:none; box-shadow:none; border-radius:0; padding:22px 24px; color:#E9DCE6;} .band3 article + article{border-left:1px solid rgba(255,255,255,.14);}
+  .band3 .can-n{color:var(--glow); font-size:2.6rem;} .band3 h3{color:#fff;} .band3 p{color:#D9C8D6;} .band3 .proof{border-top-color:rgba(255,255,255,.14);} .band3 .proof b{color:var(--glow);} .band3 .proof a{color:#fff; border-bottom-color:rgba(255,255,255,.35);}
+  @media (max-width:900px){ .band3 article + article{border-left:0; border-top:1px solid rgba(255,255,255,.14);} }
+  .bring article.key{background:var(--wine); box-shadow:none;} .bring .key h3{color:#fff;} .bring .key p{color:#F3DCE4;} .bring .key .see a{color:#fff; border-bottom-color:rgba(255,255,255,.4);}
+  .band-skills .photo-bg{background-position:42% 55% !important;}
+
+  /* calmer Home: light bands, thin lines, small numbers */
+  .hb{position:relative; padding:46px 0 40px; margin-top:34px;} .hb:before{content:""; position:absolute; z-index:-1; top:0; bottom:0; left:50%; width:100vw; transform:translateX(-50%);} .hb-blush:before{background:#FBF1F4;} .hb-lilac:before{background:#F4EFF8;}
+  .can.band3{background:none; padding:0; border-radius:0; gap:0; border-top:1px solid var(--night); margin-top:18px;} .band3 article{padding:18px 22px 6px 0; color:inherit;} .band3 article + article{border-left:1px solid #E3D3DA; padding-left:22px;}
+  .band3 .can-n{color:var(--rose); font-size:1.6rem;} .band3 h3{color:var(--night); font-size:1.12rem; margin:6px 0 4px;} .band3 p{color:var(--ink-soft); font-size:0.9rem;} .band3 .proof{border-top:0; padding-top:4px;} .band3 .proof b{color:var(--rose-deep);} .band3 .proof a{color:var(--wine); border-bottom-color:var(--rose-soft);}
+  @media (max-width:900px){ .band3 article,.band3 article + article{border-left:0; padding-left:0; border-top:1px solid #E3D3DA;} .band3 article:first-child{border-top:0;} }
+  .bring{gap:10px;} .bring article{box-shadow:none; border:1px solid var(--line); border-radius:14px; padding:14px 16px;} .bn{font-family:'Fraunces',serif; font-size:0.95rem; color:var(--rose); margin-bottom:4px;}
+  .bring article.key{background:#FBF1F4; border-color:#E9C9D3; border-top:3px solid var(--wine);} .bring .key h3{color:var(--night);} .bring .key p{color:var(--ink-soft);} .bring .key .see a{color:var(--wine); border-bottom-color:var(--rose-soft);}
+  .habits{border-top-color:var(--night);} .habits li:before{font-size:1.3rem;}
+  .band-skills .section-lede{max-width:34ch;}
+  @media (max-width:760px){ .band-skills .section-lede{max-width:22ch;} }
 </style>
 </head>
 <body>
@@ -1062,10 +1126,10 @@
       <svg class="hero-rings" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="600" cy="300" r="120"/><circle cx="600" cy="300" r="200"/><circle cx="600" cy="300" r="280"/><circle cx="600" cy="300" r="360"/><circle cx="600" cy="300" r="440"/><circle cx="600" cy="300" r="520"/><line x1="0" y1="300" x2="1200" y2="300"/></svg>
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="hero-hello">Hei, I'm Linh.</p>
+          <p class="hero-hello">Hei, I'm Linh (Chloe).</p>
           <h1>Data &amp; Reporting Specialist</h1>
-          <p class="hero-lede">Five years reporting for a 3,000-person sales force, now pointed at Finland.</p>
-          <p class="hero-text">5+ years in insurance data &amp; reporting — Power BI, SQL, VBA, Tableau — and end-to-end ownership of incentive programs for 3,000+ sales agents. Now studying for an MEng in Business Informatics at Metropolia.</p>
+          <p class="hero-lede">Five years of reporting for a 3,000-agent sales force. Now in Helsinki, building my own data tools with AI agents.</p>
+          <p class="hero-text">5+ years in insurance data and reporting with Power BI, SQL, Tableau and VBA, and full ownership of incentive programmes for 3,000+ sales agents. Now studying for an MEng in Business Informatics at Metropolia, and turning repeated reporting work into checked, automated steps.</p>
           <div class="btn-row">
             <button class="btn light" data-goto="projects">See my projects</button>
             <a class="btn ghost-light" href="#contact">Get in touch</a>
@@ -1080,75 +1144,15 @@
           <div class="portrait"><img fetchpriority="high" src="assets/image-695032774c.jpg" alt=""></div>
         </div>
       </div>
-      <div class="hero-stats">
-        <div><b>60%</b><span>less manual report prep after moving Excel reports into Tableau</span></div>
-        <div><b>90%</b><span>accuracy on cost forecasts against approved contest budgets</span></div>
-        <div><b>50%</b><span>less manual work after automating data assignment with VBA</span></div>
-        <div><b>3,000+</b><span>sales agents covered by my monthly KPI reports</span></div>
-      </div>
+      <div class="hero-stats"><a href="sun-life.html"><b>3,000+</b><span>sales agents covered by my monthly KPI reports</span><i>Sun Life case study →</i></a><a href="#experience" data-goto="experience" data-role="sunlife"><b>60%</b><span>less manual report prep after moving Excel reports into Tableau</span><i>Experience →</i></a><a href="clarilytics.html"><b>9</b><span>checked steps in my own analytics tool, built with AI agents</span><i>Clarilytics →</i></a><a href="#projects" data-goto="projects"><b>8</b><span>projects you can open on this site, from dashboards to tools</span><i>All projects →</i></a></div>
     </div>
 
-     <div class="block">
-      <div class="now-card">
-        <a class="now-img" href="#projects/rem" aria-label="See the remittance cost dashboard"><img src="assets/rem-01-home.jpg" alt="Home page of my remittance cost dashboard" loading="lazy" decoding="async"></a>
-        <div class="now-body">
-          <div class="kicker">What I'm working on now · Master's thesis</div>
-          <div class="now-tags"><span>Agentic AI</span><span>Power BI</span><span>World Bank data</span></div>
-          <h2>Which way of sending money home costs the least?</h2>
-          <p>My thesis looks at how international customers in South Asia and Vietnam can pay at the lowest cost. As a first step I made a Power BI dashboard on 204,469 World Bank price quotes with an agentic AI workflow, where every stage is checked before the next one starts.</p>
-          <div class="btn-row">
-            <button class="btn" data-goto="projects" data-project="rem">See the dashboard</button>
-          </div>
-        </div>
-      </div>
-    </div>
+<div class="block hb hb-blush"><p class="kicker-h">What I can do</p><h2 class="section-title">Three things I do well</h2><div class="can band3"><article><span class="can-n">01</span><h3>Report and explain</h3><p>Turn raw data into reports that answer one question per page, and say what to do next.</p><p class="proof"><b>See it in</b> <a href="#projects/rem">Remittance dashboard</a> · <a href="#projects/pbi">Sales dashboard</a> · <a href="sun-life.html">Sun Life contests</a></p></article><article><span class="can-n">02</span><h3>Build tools people use</h3><p>When a report is not enough, I build the tool: a calculator, a lead dashboard, a study app.</p><p class="proof"><b>See it in</b> <a href="sun-life.html#tools">Income calculator</a> · <a href="#projects/lead">Lead dashboard</a> · <a href="#projects/vocab">Finnish app</a></p></article><article><span class="can-n">03</span><h3>Put AI agents to work, safely</h3><p>AI agents do the repeated steps. Independent checks grade them, and a person approves.</p><p class="proof"><b>See it in</b> <a href="clarilytics.html">Clarilytics</a> · <a href="formulette-lab.html">Formulette Lab</a> · <a href="formulette.html">Formulette</a></p></article></div></div>
 
-    <div class="block">
-      <div class="feature">
-        <div class="feature-body">
-          <div class="kicker">Featured case study · Sun Life Vietnam</div>
-          <h2>Running monthly sales contests for a 3,000-agent sales force</h2>
-          <p>How a reporting role grew into owning national contests end to end — budgets, legal checks, payouts — and why I built an income calculator and posters so agents could see what they were working towards.</p>
-          <ul class="steps-mini" aria-label="Contest steps covered">
-            <li>Plan &amp; budget</li><li>Approve</li><li>Launch</li><li>Track</li><li>Pay out</li>
-          </ul>
-          <div class="btn-row">
-            <a class="btn" href="sun-life.html">Read the case study</a>
-            <button class="btn ghost" data-goto="projects" data-project="calc" data-open="calcEmbed">Try the calculator</button>
-          </div>
-        </div>
-        <div class="feature-art" aria-hidden="true">
-          <img class="a1" src="assets/image-16c8dbcc20.jpg" alt="" loading="lazy" decoding="async">
-          <img class="a2" src="assets/image-d39fa469bf.jpg" alt="" loading="lazy" decoding="async">
-        </div>
-      </div>
-    </div>
+<div class="block"><p class="kicker-h">How I can help your team</p><h2 class="section-title">What I bring to a data role</h2><div class="bring"><article class="key"><span class="bn">01</span><h3>KPI reporting at scale</h3><p>Monthly KPI reports for 3,000+ sales agents.</p><div class="see"><a href="sun-life.html">Sun Life case study</a> <a href="#experience" data-goto="experience" data-role="sunlife">Experience</a></div></article><article><span class="bn">02</span><h3>Automating manual work</h3><p>Excel to Tableau: 60% less prep. VBA: 50% less manual work.</p><div class="see"><a href="#experience" data-goto="experience" data-role="sunlife">Experience</a></div></article><article><span class="bn">03</span><h3>Finding the cause</h3><p>Traced a profit drop to faulty returns and one slow carrier.</p><div class="see"><a href="#projects/pbi">Sales dashboard</a></div></article><article><span class="bn">04</span><h3>Budget control</h3><p>Contest cost forecasts within 90% of the approved budget.</p><div class="see"><a href="sun-life.html">Sun Life case study</a></div></article><article class="key"><span class="bn">05</span><h3>Checking the numbers</h3><p>Rebuilt an analysis from raw data: 28 of 28 figures the same.</p><div class="see"><a href="#projects/rem">Remittance dashboard</a> <a href="clarilytics.html">Clarilytics</a></div></article><article class="key"><span class="bn">06</span><h3>AI agents, safely</h3><p>Agents do the repeated work, an independent check grades it, I approve.</p><div class="see"><a href="clarilytics.html">Clarilytics</a> <a href="formulette-lab.html">Formulette Lab</a></div></article><article><span class="bn">07</span><h3>Tools, not just reports</h3><p>An income calculator, a lead dashboard and a study app.</p><div class="see"><a href="sun-life.html#tools">Income calculator</a> <a href="#projects/lead">Lead dashboard</a> <a href="#projects/vocab">Finnish app</a></div></article><article><span class="bn">08</span><h3>Business and IT together</h3><p>Requirements and UAT with IT teams, in Agile delivery.</p><div class="see"><a href="#experience" data-goto="experience" data-role="sunlife">Experience</a></div></article></div></div>
 
-    <div class="block">
-      <h2 class="section-title">What I bring to a data role</h2>
-      <p class="section-lede">Each row links a common requirement in data &amp; reporting roles to where I've already done it.</p>
-      <table class="fit-table">
-        <thead><tr><th>What the role needs</th><th>Where I've done it</th></tr></thead>
-        <tbody>
-          <tr><td>Reliable KPI &amp; performance reporting at scale</td><td>Owned monthly KPI, turnover and risk-control reporting for a 3,000+ agent sales force at Sun Life Vietnam.</td></tr>
-          <tr><td>Automating manual reporting</td><td>Moved manual Excel reports into Tableau dashboards on the company Data Lake (est. 60% less prep time); automated daily data assignment with VBA (50% less manual work).</td></tr>
-          <tr><td>Budget control &amp; forecasting</td><td>Ran national sales contests end to end, keeping cost forecasts within 90% accuracy of approved budget.</td></tr>
-          <tr><td>Working across business and IT</td><td>Defined requirements and ran UAT with IT and Regional Office teams under Agile delivery.</td></tr>
-          <tr><td>Using AI safely to work faster</td><td>Used an agentic AI workflow to produce a remittance cost dashboard, reviewing each stage against written pass criteria before approving the next.</td></tr>
-          <tr><td>Building tools, not just reports</td><td>An incentive &amp; income calculator for sales agents, and a lead dashboard for a real-estate side project.</td></tr>
-        </tbody>
-      </table>
-    </div>
+<div class="block hb hb-lilac"><p class="kicker-h">How I work</p><h2 class="section-title">Four habits behind every report</h2><ol class="habits"><li><b>Start from the question</b><span>Before I open the data, I write down the question and who will decide with the answer.</span></li><li><b>Check before anyone reads</b><span>People only trust a report once its logic has been checked with the teams who own the data.</span></li><li><b>Show both numbers</b><span>When two sources disagree, I show both with the reason, instead of quietly picking one.</span></li><li><b>Automate the repeated step first</b><span>That is where the hours go, and where mistakes slip in when time is short.</span></li></ol></div>
 
-
-    <div class="block">
-      <h2 class="section-title">Languages</h2>
-      <div class="langs" style="margin-top:20px;">
-        <div class="lang"><b>English</b><span>IELTS 6.5 / TOEIC 800+</span></div>
-        <div class="lang"><b>Finnish</b><span>Studying A1.2 at Metropolia · practising with a <a href="https://suomi-vocab-app.vercel.app/" target="_blank" rel="noopener">vocabulary app I built</a></span></div>
-        <div class="lang"><b>Vietnamese</b><span>Native</span></div>
-      </div>
-    </div>
   </section>
 
   <!-- =================== EXPERIENCES =================== -->
@@ -1156,7 +1160,7 @@
     <div class="page-band band-exp"><div class="photo-bg" style="background-image:url(assets/image-e777b81e9f.jpg)"></div>
       <div class="page-band-inner">
         <h2 class="section-title">Experiences</h2>
-        <p class="section-lede">From cosmetics R&amp;D to insurance data and reporting, and now a master's in Finland. Open a role to see the skills it built and what I learned along the way.</p>
+        <p class="section-lede">From cosmetics R&amp;D to insurance data and reporting, and now a master's in Finland. Open a role to see what I did, what I took from it, and where you can see it.</p>
       </div>
     </div>
 
@@ -1165,70 +1169,68 @@
     
     <div class="role" data-role="now">
       <button class="role-head" aria-expanded="false" aria-controls="panel-now"><span class="ry" aria-hidden="true">2026</span>
-        <span><span class="role-title">Master's student &amp; self-study</span> <span class="role-org">— Metropolia UAS</span></span>
+        <span><span class="role-title">Master's student, Business Informatics</span> <span class="role-org">— Metropolia UAS</span><span class="role-context"><b>Helsinki</b> full-time study, and my own projects alongside</span></span>
         <span class="chev"><span class="role-dates">Aug 2026 – Present · Finland</span><i aria-hidden="true">▾</i></span>
         <span class="role-mdates">Aug 2026 – Present · Finland</span>
-        <span class="role-short">Studying Business Informatics and teaching myself to apply AI to everyday work.</span>
+        <span class="role-short">Studying how businesses use data, digital strategy and AI, and building my own tools along the way.</span>
       </button>
-      <div class="role-panel" id="panel-now"><div><div class="role-inner">
-        
-        <ul class="bullets"><li><div class="b-cv">Pursuing a Master of Engineering in Business Informatics at Metropolia University of Applied Sciences.</div><div class="b-learn"><b>What it taught me</b>Focus on data-driven business systems, digital transformation and applied AI.</div></li><li><div class="b-cv">Continuously self-studying how to apply AI to daily productivity.</div><div class="b-learn"><b>What it taught me</b>Putting it into practice by building small tools: a lead dashboard for a friend's real-estate business, a Finnish vocabulary app for my own course, and a remittance cost dashboard made with an agentic AI workflow.<br><button class="text-link" data-goto="projects">See the projects</button></div></li></ul>
-        <div class="chips"><span class="chip">Business Informatics</span><span class="chip">Agentic AI</span><span class="chip">Power BI</span><span class="chip">Applied AI</span><span class="chip">Self-directed learning</span><span class="chip">Prototyping tools</span></div>
+      <div class="role-panel" id="panel-now"><div><div class="role-inner"><ul class="bullets"><li><div class="b-cv">Master of Engineering in Business Informatics: data-driven business systems, digital transformation and applied AI.</div></li><li><div class="b-cv">Courses include Business Modelling, Digital Strategy, and Research Methods and Skills.</div></li><li><div class="b-cv">Finnish at Metropolia: A1 completed, now studying toward A2.</div></li></ul><div class="chips"><span class="chip">Business Informatics</span><span class="chip">Digital strategy</span><span class="chip">Business modelling</span><span class="chip">Research methods</span><span class="chip">Finnish</span></div><section class="alongside" aria-label="Alongside my studies"><div class="al-head"><span>Alongside my studies</span><h4>Daily learning and building</h4><p>Every tool started from a real problem: a report I made by hand, a cost I wanted to know, words I needed to learn.</p></div><div class="role-grid"><ul class="bullets"><li><div class="b-cv">Designed <a href="clarilytics.html">Clarilytics</a>, an analytics pipeline where AI agents do the repeated steps of a report, an independent agent checks them, and I approve every release.</div></li><li><div class="b-cv">Built <a href="formulette.html">Formulette</a>, which costs a cosmetic from its ingredient list, and <a href="formulette-lab.html">Formulette Lab</a>, where six AI agents run my old minilab.</div></li><li><div class="b-cv">Built a <a href="#projects/vocab" data-goto="projects" data-project="vocab">Finnish study app</a> that my classmates use: 312 course words, 12 grammar topics, dialogues and oral-test practice.</div></li><li><div class="b-cv">Use AI agents every day, also for the repeating admin tasks of a part-time job.</div></li></ul><aside class="take"><b>What I took from it</b><p>A tool is only finished when someone else can trust it. So every tool has its checks written down before it is built.</p><div class="see-it"><small>See it</small><a href="clarilytics.html">Clarilytics</a> <a href="formulette.html">Formulette</a> <a href="formulette-lab.html">Formulette Lab</a> <a href="#projects/vocab" data-goto="projects" data-project="vocab">Finnish app</a></div></aside></div></section>
       </div></div></div>
     </div>
 
+
     <div class="role" data-role="sunlife">
       <button class="role-head" aria-expanded="false" aria-controls="panel-sunlife"><span class="ry" aria-hidden="true">2024</span>
-        <span><span class="role-title">Specialist, Agency Reporting &amp; Statistics</span> <span class="role-org">— Sun Life Vietnam</span><span class="role-context">🌐 Part of Sun Life, a Canadian financial services group</span></span>
+        <span><span class="role-title">Specialist, Agency Reporting &amp; Statistics</span> <span class="role-org">— Sun Life Vietnam</span><span class="role-context"><b>Sun Life group</b> Canadian financial services</span></span>
         <span class="chev"><span class="role-dates">Nov 2024 – Aug 2026 · Ho Chi Minh City</span><i aria-hidden="true">▾</i></span>
         <span class="role-mdates">Nov 2024 – Aug 2026 · Ho Chi Minh City</span>
         <span class="role-short">Started on agency reporting for the Regional Office, then took on the national sales contests as well.</span>
       </button>
       <div class="role-panel" id="panel-sunlife"><div><div class="role-inner">
         <div class="growth"><div><b>Where I started</b>Monthly KPI, turnover and risk-control reporting for the Agency channel, delivered to the Regional Office.</div><div class="arrow" aria-hidden="true">→</div><div><b>What I took on next</b>Running the national agency contests and customer campaigns — from planning and budget to legal checks and payouts.</div></div>
-        <ul class="bullets"><li><div class="b-cv">Owned monthly KPIs, agent turnover, and risk-control reporting for the Agency sales channel for a <span class="metric">3,000+ agent</span> sales force; partnered with IT and Regional Office (RO) teams to define requirements and run UAT, validating report logic and data accuracy under Agile delivery.</div><div class="b-learn"><b>What it taught me</b>People only trust a report once its logic has been checked with the teams who own the data. Running UAT with IT and the Regional Office taught me to test the numbers before anyone reads them.</div></li><li><div class="b-cv">Key project: Spearheaded migration of manual Excel reports into centralized Tableau dashboards integrated with the company Data Lake, reducing manual report preparation time by an estimated <span class="metric">60%</span>.</div><div class="b-learn"><b>What it taught me</b>A migration is mostly about agreeing definitions. Each Excel report had to be rebuilt so the dashboard gave the same answer from the central data, before the old file could be retired.</div></li><li><div class="b-cv">Managed end-to-end execution of national Agency sales contests – planning, budget control and cost/performance analysis, (non-cash) payout logistics, and registration processes – delivering financial projections and maintaining cost forecasts within <span class="metric">90% accuracy</span> of approved budget to support timely business decisions.</div><div class="b-learn"><b>What it taught me</b>Keeping one timeline across legal, compliance, procurement, finance and vendors. Every contest had to be approved, announced, tracked and paid out on schedule.<br><a class="text-link" href="sun-life.html">Read the case study</a></div></li><li><div class="b-cv">Authored contest communication materials (program memorandums, training decks, sales-force Q&amp;A, posters) and coordinated cross-functionally to ensure consistent nationwide rollout.</div><div class="b-learn"><b>What it taught me</b>Agents act on what they can understand at a glance. That is why I turned contest rules into a monthly poster and an income calculator.<br><button class="text-link" data-goto="projects" data-project="calc">See the calculator</button> · <button class="text-link" data-goto="projects" data-project="poster">See the poster</button></div></li></ul>
+        <div class="role-grid"><ul class="bullets"><li><div class="b-cv">Owned monthly KPIs, agent turnover, and risk-control reporting for the Agency sales channel for a <span class="metric">3,000+ agent</span> sales force; partnered with IT and Regional Office (RO) teams to define requirements and run UAT, validating report logic and data accuracy under Agile delivery.</div></li><li><div class="b-cv">Key project: Spearheaded migration of manual Excel reports into centralized Tableau dashboards integrated with the company Data Lake, reducing manual report preparation time by an estimated <span class="metric">60%</span>.</div></li><li><div class="b-cv">Managed end-to-end execution of national Agency sales contests – planning, budget control and cost/performance analysis, (non-cash) payout logistics, and registration processes – delivering financial projections and maintaining cost forecasts within <span class="metric">90% accuracy</span> of approved budget to support timely business decisions.</div></li><li><div class="b-cv">Authored contest communication materials (program memorandums, training decks, sales-force Q&amp;A, posters) and coordinated cross-functionally to ensure consistent nationwide rollout.</div></li></ul><aside class="take"><b>What I took from it</b><p>People only trust a report once its logic has been checked with the teams who own the data. So I test the numbers before anyone reads them.</p><div class="see-it"><small>See it</small><a href="sun-life.html">Sun Life case study</a> <a href="sun-life.html#tools">Calculator and poster</a></div></aside></div>
         <div class="chips"><span class="chip">KPI reporting</span><span class="chip">Tableau</span><span class="chip">Data Lake</span><span class="chip">UAT</span><span class="chip">Agile</span><span class="chip">Budgeting &amp; forecasting</span><span class="chip">Contest design</span><span class="chip">Stakeholder management</span></div>
       </div></div></div>
     </div>
 
     <div class="role" data-role="csc">
       <button class="role-head" aria-expanded="false" aria-controls="panel-csc"><span class="ry" aria-hidden="true">2023</span>
-        <span><span class="role-title">Senior Analyst, Customer Support Center (CSC)</span> <span class="role-org">— Manulife Vietnam</span><span class="role-context">🌐 Part of Manulife, a Canadian financial services group</span></span>
+        <span><span class="role-title">Senior Analyst, Customer Support Center (CSC)</span> <span class="role-org">— Manulife Vietnam</span><span class="role-context"><b>Manulife group</b> Canadian financial services</span></span>
         <span class="chev"><span class="role-dates">Feb 2023 – Oct 2024 · Ho Chi Minh City</span><i aria-hidden="true">▾</i></span>
         <span class="role-mdates">Feb 2023 – Oct 2024 · Ho Chi Minh City</span>
         <span class="role-short">Dashboards, automation and incentive models for a customer service team.</span>
       </button>
       <div class="role-panel" id="panel-csc"><div><div class="role-inner">
         
-        <ul class="bullets"><li><div class="b-cv">Designed and maintained Power BI dashboards for <span class="metric">45+</span> Customer Service Representatives (CSRs) to track real-time productivity, persistency, and call metrics.</div><div class="b-learn"><b>What it taught me</b>A real-time view only changes behaviour if a supervisor can read it at a glance. Fewer, clearer measures beat more of them.<br><em>The original dashboards run on confidential company data, so I can't show them. To show the same skills, I built a new Power BI dashboard on a sample dataset.</em><br><button class="text-link" data-goto="projects" data-project="pbi">See the Power BI dashboard</button></div></li><li><div class="b-cv">Automated daily data assignment workflows to CSRs using Excel VBA, successfully reducing manual workload by <span class="metric">50%</span>.</div><div class="b-learn"><b>What it taught me</b>Automate the repetitive daily step first, because that is where the hours go.</div></li><li><div class="b-cv">Built dynamic reporting tools that improved visibility of operational KPIs, enabling faster, data-driven decisions by supervisors.</div><div class="b-learn"><b>What it taught me</b>Design for the person making the decision, not for the person who owns the data.</div></li><li><div class="b-cv">Managed monthly incentive models and performance analytics to ensure accurate and transparent income calculation for the support team.</div><div class="b-learn"><b>What it taught me</b>Income calculations must be explainable line by line, or people won't trust them. I carried this into the income calculator I built later at Sun Life.</div></li></ul>
+        <div class="role-grid"><ul class="bullets"><li><div class="b-cv">Designed and maintained Power BI dashboards for <span class="metric">45+</span> Customer Service Representatives (CSRs) to track real-time productivity, persistency, and call metrics.</div></li><li><div class="b-cv">Automated daily data assignment workflows to CSRs using Excel VBA, successfully reducing manual workload by <span class="metric">50%</span>.</div></li><li><div class="b-cv">Built dynamic reporting tools that improved visibility of operational KPIs, enabling faster, data-driven decisions by supervisors.</div></li><li><div class="b-cv">Managed monthly incentive models and performance analytics to ensure accurate and transparent income calculation for the support team.</div></li></ul><aside class="take"><b>What I took from it</b><p>A real-time view only changes behaviour if a supervisor can read it at a glance. And income figures must be explainable line by line, or people won't trust them.</p><div class="see-it"><small>See it</small><a href="#projects/pbi">Power BI dashboard (sample data)</a></div><p class="conf">The original dashboards run on confidential company data, so I rebuilt the same skills on a sample dataset.</p></aside></div>
         <div class="chips"><span class="chip">Power BI</span><span class="chip">Excel VBA</span><span class="chip">Operational KPIs</span><span class="chip">Incentive models</span><span class="chip">Performance analytics</span></div>
       </div></div></div>
     </div>
 
     <div class="role" data-role="dmtm">
       <button class="role-head" aria-expanded="false" aria-controls="panel-dmtm"><span class="ry" aria-hidden="true">2021</span>
-        <span><span class="role-title">Specialist, Business Support – Direct-Tele Marketing (DMTM)</span> <span class="role-org">— Manulife Vietnam</span><span class="role-context">🌐 Part of Manulife, a Canadian financial services group</span></span>
+        <span><span class="role-title">Specialist, Business Support – Direct-Tele Marketing (DMTM)</span> <span class="role-org">— Manulife Vietnam</span><span class="role-context"><b>Manulife group</b> Canadian financial services</span></span>
         <span class="chev"><span class="role-dates">Mar 2021 – Feb 2023 · Ho Chi Minh City</span><i aria-hidden="true">▾</i></span>
         <span class="role-mdates">Mar 2021 – Feb 2023 · Ho Chi Minh City</span>
         <span class="role-short">Sales reporting, partner payments and my first incentive campaigns.</span>
       </button>
       <div class="role-panel" id="panel-dmtm"><div><div class="role-inner">
         
-        <ul class="bullets"><li><div class="b-cv">Managed daily sales reporting and analyzed conversion rates across direct and telemarketing channels, informing lead allocation adjustments that improved channel efficiency.</div><div class="b-learn"><b>What it taught me</b>Analysis is useful when it ends in an action. Here, the action was deciding where the next leads should go.</div></li><li><div class="b-cv">Oversaw partner payment processes (service and system fees), ensuring <span class="metric">100% transparency</span> in financial reconciliation.</div><div class="b-learn"><b>What it taught me</b>Reconciliation discipline: every fee must trace back to a source record.</div></li><li><div class="b-cv">Prepared data-driven “Hot Contests” campaigns and cost-tracking reports supporting the Sales team.</div><div class="b-learn"><b>What it taught me</b>My first time designing incentive campaigns. It was the starting point for the national contests I later ran at Sun Life.</div></li><li><div class="b-cv">Awarded "DMTM Best Staff of the Year 2021."</div><div></div></li></ul>
+        <div class="role-grid"><ul class="bullets"><li><div class="b-cv">Managed daily sales reporting and analyzed conversion rates across direct and telemarketing channels, informing lead allocation adjustments that improved channel efficiency.</div></li><li><div class="b-cv">Oversaw partner payment processes (service and system fees), ensuring <span class="metric">100% transparency</span> in financial reconciliation.</div></li><li><div class="b-cv">Prepared data-driven “Hot Contests” campaigns and cost-tracking reports supporting the Sales team.</div></li><li><div class="b-cv">Awarded "DMTM Best Staff of the Year 2021."</div></li></ul><aside class="take"><b>What I took from it</b><p>Analysis is useful when it ends in an action. Here, the action was deciding where the next leads should go. It was also where my first incentive campaigns began.</p></aside></div>
         <div class="chips"><span class="chip">Sales reporting</span><span class="chip">Conversion analysis</span><span class="chip">Financial reconciliation</span><span class="chip">Small campaign cost tracking</span></div>
       </div></div></div>
     </div>
 
     <div class="role" data-role="dally">
       <button class="role-head" aria-expanded="false" aria-controls="panel-dally"><span class="ry" aria-hidden="true">2017</span>
-        <span><span class="role-title">R&amp;D and Quality Assurance Staff</span> <span class="role-org">— Dally Co., Ltd. (Lacdy &amp; Dally Cosmetics)</span><span class="role-context">🌐 A newly established local cosmetics brand, founded by an owner with 25 years of importing cosmetics from Europe</span></span>
+        <span><span class="role-title">R&amp;D and Quality Assurance Staff</span> <span class="role-org">— Dally Co., Ltd. (Lacdy &amp; Dally Cosmetics)</span><span class="role-context"><b>Local brand</b> new company, founded by an importer of European cosmetics with 25 years in the trade</span></span>
         <span class="chev"><span class="role-dates">Jun 2017 – Dec 2020 · Ho Chi Minh City</span><i aria-hidden="true">▾</i></span>
         <span class="role-mdates">Jun 2017 – Dec 2020 · Ho Chi Minh City</span>
         <span class="role-short">Product research, compliance and sales training at a new cosmetics company.</span>
       </button>
       <div class="role-panel" id="panel-dally"><div><div class="role-inner">
         
-        <ul class="bullets"><li><div class="b-cv">Managed product research and production activities for <span class="metric">44+</span> cosmetic SKUs.</div><div class="b-learn"><b>What it taught me</b>Running many products in parallel taught me to track status carefully so nothing slips.</div></li><li><div class="b-cv">Oversaw legal documentation and compliance for product registration and distribution.</div><div class="b-learn"><b>What it taught me</b>How to work to regulatory requirements. This helped later, when every sales contest needed legal and compliance approval.</div></li><li><div class="b-cv">Delivered product-knowledge training for the sales department.</div><div class="b-learn"><b>What it taught me</b>Explaining a technical product to a sales team in plain words.</div></li></ul>
+        <div class="role-grid"><ul class="bullets"><li><div class="b-cv">Managed product research and production activities for <span class="metric">44+</span> cosmetic SKUs.</div></li><li><div class="b-cv">Oversaw legal documentation and compliance for product registration and distribution.</div></li><li><div class="b-cv">Delivered product-knowledge training for the sales department.</div></li></ul><aside class="take"><b>What I took from it</b><p>How to work to regulatory requirements. It helped later, when every sales contest needed legal and compliance approval.</p><div class="see-it"><small>See it</small><a href="formulette.html">Formulette</a> <a href="formulette-lab.html">Formulette Lab</a></div></aside></div>
         <div class="chips"><span class="chip">Product development</span><span class="chip">Regulatory compliance</span><span class="chip">Documentation</span><span class="chip">Sales training</span></div>
       </div></div></div>
     </div>
@@ -1239,34 +1241,45 @@
     <div class="page-band band-proj"><div class="photo-bg" style="background-image:url(assets/image-65486420b5.jpg)"></div>
       <div class="page-band-inner">
         <h2 class="section-title">Projects</h2>
-        <p class="section-lede proj-lede">Click a project to see how I built it and why.</p>
+        <p class="section-lede proj-lede">Two case studies, my own projects, and three dashboards. Each one has its own colours, so you can tell them apart.</p>
       </div>
     </div>
 
     <div class="proj-overview">
-      <div class="proj-grid">
-        <a class="proj-card" href="#projects/calc" data-key="calc">
-          <div class="ci"><img alt="" loading="lazy"><span class="cnum">01</span><span class="ccap"><span class="ck">Work tool</span><span class="ct">Incentive &amp; Income Calculator</span></span></div>
-          <div class="cb"><span class="cs">Agents see which incentive programs pay out and how much, instead of working it out by hand from spreadsheets each month.</span><span class="cm"><span>Interactive demo</span><span>Case study</span></span><span class="cgo">View project</span></div>
-        </a><a class="proj-card" href="#projects/lead" data-key="lead">
-          <div class="ci"><img alt="" loading="lazy"><span class="cnum">02</span><span class="ccap"><span class="ck">Side project</span><span class="ct">Real-Estate Lead Dashboard</span></span></div>
-          <div class="cb"><span class="cs">Pulls enquiries from several property websites into one view, so a realtor sees which listings and leads need attention.</span><span class="cm"><span>Interactive demo</span><span>Vercel</span></span><span class="cgo">View project</span></div>
-        </a><a class="proj-card" href="#projects/rem" data-key="rem">
-          <div class="ci"><img alt="" loading="lazy"><span class="cnum">03</span><span class="ccap"><span class="ck">Agentic AI · Power BI</span><span class="ct">Remittance Cost Dashboard</span></span></div>
-          <div class="cb"><span class="cs">How much families in 13 countries lose when money is sent home, and which route is cheapest. Made with an agentic AI workflow, checked at every stage.</span><span class="cm"><span>Agentic AI</span><span>Power BI</span><span>Thesis groundwork</span></span><span class="cgo">View project</span></div>
-        </a><a class="proj-card" href="#projects/pbi" data-key="pbi">
-          <div class="ci"><img alt="" loading="lazy"><span class="cnum">04</span><span class="ccap"><span class="ck">Power BI</span><span class="ct">Power BI Sales Dashboard</span></span></div>
-          <div class="cb"><span class="cs">Orders held steady but profit almost halved. I traced it to two separate causes and what to do about each.</span><span class="cm"><span>Power BI</span><span>DAX</span><span>Root-cause analysis</span></span><span class="cgo">View project</span></div>
+      <h3 class="group-title proj-first-title">Case studies</h3>
+      <div class="proj-grid proj-two">
+        <a class="proj-card" style="--cc:#2A1B2E" href="clarilytics.html">
+          <div class="ci"><img src="assets/clr-card.jpg" alt="" loading="lazy"><span class="cnum">01</span><span class="ccap"><span class="ck">Own analytics tool · December 2026</span><span class="ct">Clarilytics: nine checked steps from raw data to a report</span></span></div>
+          <div class="cb"><span class="cs">Reports repeat the same steps, so I built a tool for them. See what each step does, who checks it, and what I decide.</span><span class="cm"><span>AI agents</span><span>Python</span><span>SQL</span><span>Power BI</span></span><span class="cgo">Read the story</span></div>
+        </a><a class="proj-card" style="--cc:#1F2A44" href="sun-life.html">
+          <div class="ci"><img src="assets/cover-sunlife.jpg" alt="" loading="lazy"><span class="cnum">02</span><span class="ccap"><span class="ck">Work at Sun Life Vietnam · 2024 to 2026</span><span class="ct">Running sales contests for 3,000 agents</span></span></div>
+          <div class="cb"><span class="cs">How a reporting role grew into owning national contests, and the income calculator and posters I built for the agents.</span><span class="cm"><span>Incentives</span><span>Budgeting</span><span>Calculator demo</span></span><span class="cgo">Read the story</span></div>
         </a>
       </div>
-      <h3 class="group-title proj-more-title">Hobby project &amp; work sample</h3>
+            <h3 class="group-title proj-more-title">Personal projects</h3>
       <div class="proj-grid">
-        <a class="proj-card" href="#projects/vocab" data-key="vocab">
-          <div class="ci"><img src="assets/image-d68f6837e0.jpg" alt="" loading="lazy"><span class="ccap"><span class="ck">Hobby project</span><span class="ct">Finnish Vocabulary App</span></span></div>
-          <div class="cb"><span class="cs">The study app I built for my Finnish course. I use it the most, and my classmates use it too.</span><span class="cm"><span>Live app</span><span>Vercel</span></span><span class="cgo">View project</span></div>
-        </a><a class="proj-card" href="#projects/poster" data-key="poster">
-          <div class="ci fit"><img alt="" loading="lazy"><span class="ccap"><span class="ck">Work sample</span><span class="ct">Monthly Contest Poster</span></span></div>
-          <div class="cb"><span class="cs">A recurring sales-contest poster for the agency sales force, made with AI tools within brand guidelines.</span><span class="cm"><span>Communication</span></span><span class="cgo">View project</span></div>
+        <a class="proj-card" style="--cc:#1E473C" href="formulette.html">
+          <div class="ci"><img src="assets/cover-formulette.jpg" alt="" loading="lazy"><span class="cnum">03</span><span class="ccap"><span class="ck">Data study · open data</span><span class="ct">Formulette by Linh (Chloe)</span></span></div>
+          <div class="cb"><span class="cs">€19 on the shelf, about €2.32 of ingredients. A tool that costs a cosmetic backwards from its INCI list and compares it with the market.</span><span class="cm"><span>Python</span><span>SQL</span><span>Open data</span></span><span class="cgo">Read the story</span></div>
+        </a><a class="proj-card" style="--cc:#3A2340" href="formulette-lab.html">
+          <div class="ci"><img src="assets/cover-lab.jpg" alt="" loading="lazy"><span class="cnum">04</span><span class="ccap"><span class="ck">Six AI agents</span><span class="ct">Formulette Lab</span></span></div>
+          <div class="cb"><span class="cs">My old minilab, run like a one-person R&amp;D business: six AI agents take one formula from first search to costing and label.</span><span class="cm"><span>AI agents</span><span>Costing</span><span>EU compliance</span></span><span class="cgo">Read the story</span></div>
+        </a><a class="proj-card" style="--cc:#3B5230" href="#projects/vocab" data-key="vocab">
+          <div class="ci"><img src="assets/image-d68f6837e0.jpg" alt="" loading="lazy"><span class="cnum">05</span><span class="ccap"><span class="ck">Study app</span><span class="ct">Finnish Vocabulary App</span></span></div>
+          <div class="cb"><span class="cs">The study app I built for my Finnish course: words, dialogues, oral test and grammar. My classmates use it too.</span><span class="cm"><span>Live app</span><span>Vercel</span></span><span class="cgo">View project</span></div>
+        </a>
+      </div>
+<h3 class="group-title proj-more-title">Dashboards</h3>
+      <div class="proj-grid">
+        <a class="proj-card" style="--cc:#22303F" href="#projects/rem" data-key="rem">
+          <div class="ci"><img src="assets/cover-rem.jpg" alt="" loading="lazy"><span class="cnum">06</span><span class="ccap"><span class="ck">Power BI · AI agents · December 2026</span><span class="ct">Remittance Dashboard</span></span></div>
+          <div class="cb"><span class="cs">$200 sent home, $7.14 lost on the way. Built from raw data with AI agents in my own tool, Clarilytics, with every step checked.</span><span class="cm"><span>Power BI</span><span>SQL</span><span>Made with Clarilytics</span></span><span class="cgo">View project</span></div>
+        </a><a class="proj-card" style="--cc:#2C1F2A" href="#projects/pbi" data-key="pbi">
+          <div class="ci"><img src="assets/image-23ab9ba1cb.jpg" alt="" loading="lazy"><span class="cnum">07</span><span class="ccap"><span class="ck">Power BI · October 2026</span><span class="ct">Sales Dashboard</span></span></div>
+          <div class="cb"><span class="cs">Orders held steady but profit almost halved. I traced it to two separate causes and what to do about each.</span><span class="cm"><span>Power BI</span><span>DAX</span><span>Root-cause analysis</span></span><span class="cgo">View project</span></div>
+        </a><a class="proj-card" style="--cc:#34405A" href="#projects/lead" data-key="lead">
+          <div class="ci"><img src="assets/image-66a7e60c62.jpg" alt="" loading="lazy"><span class="cnum">08</span><span class="ccap"><span class="ck">Side project · September 2026</span><span class="ct">Real-Estate Lead Dashboard</span></span></div>
+          <div class="cb"><span class="cs">Pulls enquiries from several property websites into one view, so a realtor sees which listings and leads need attention.</span><span class="cm"><span>Interactive demo</span><span>Vercel</span></span><span class="cgo">View project</span></div>
         </a>
       </div>
     </div>
@@ -1276,146 +1289,79 @@
 
     <div class="project-list">
 
-      <article class="project proj-item" id="p-calc" data-key="calc">
-        <div class="project-top">
-          <div>
-            <span class="project-index">Project 01</span>
-            <h3 class="project-title">Incentive &amp; Income Calculator</h3>
-            <div class="tags"><span class="tag">Interactive demo</span><span class="tag plum">Full case study</span></div>
-            <p>Agents and team leaders enter their production and activity numbers and instantly see which incentive programs pay out, how much, and their progress on longer-term targets — replacing a manual, spreadsheet-driven process the sales force used to work through by hand each month.</p>
-            <div class="btn-row">
-              <button class="btn small see-toggle" data-target="calcEmbed" data-open-label="Try it live" data-close-label="Hide the demo" aria-expanded="false">Try it live</button>
-              <a class="btn small ghost" href="sun-life.html">Read the full story</a>
-            </div>
-          </div>
-          <img class="project-thumb" src="assets/image-d39fa469bf.jpg" alt="Screenshot of the incentive and income calculator" loading="lazy" decoding="async">
-        </div>
-        <div class="embed" id="calcEmbed" hidden>
-          <iframe loading="lazy" data-src="assets/demo-d516855e3b.html" title="Incentive and income calculator demo" class="f-calc"></iframe>
-        </div>
-        <p class="project-note"><strong>Disclaimer:</strong> This demo uses a fictional company name and illustrative figures. The version I built and shipped runs on my former employer's real incentive-plan rules, which are confidential and not publicly shareable — this demo shows the same interaction design and calculation logic instead.</p>
-      </article>
 
-      <article class="project proj-item" id="p-lead" data-key="lead">
-        <div class="project-top">
-          <div>
-            <span class="project-index">Project 02</span>
-            <h3 class="project-title">Real-Estate Lead Dashboard</h3>
-            <div class="tags"><span class="tag">Interactive demo</span><span class="tag soon">Hosted on Vercel</span><span class="tag soon">Side project · in progress</span></div>
-            <p>A side project I'm building for a friend who works as a lead realtor, to help him run his listings and leads in one place.</p>
-            <p>His listings are promoted on several property websites at once, so enquiries arrive from many places. The dashboard pulls them into one view with six tabs: daily leads and pipeline at a glance, listings losing leads because they expired or drawing little interest, a scorecard per website with the busiest weekdays, the customer pipeline from enquiry to viewing, a call list of repeat and hot buyers, and the reasons leads drop.</p>
-            <div class="btn-row">
-              <button class="btn small see-toggle" data-target="leadEmbed" data-open-label="Try the demo" data-close-label="Hide the demo" aria-expanded="false">Try the demo</button>
-              <button class="btn small ghost see-toggle" data-target="leadMore" data-open-label="What it does" data-close-label="Show less" aria-expanded="false">What it does</button>
-            </div>
-            <p class="demo-hint"><span aria-hidden="true">👆</span> In the demo, <strong>click through the 6 tabs</strong> (Overview → Reasons) and switch to <strong>Listings</strong> at the top. Each tab is a different view of the same leads.</p>
-          </div>
-          <img class="project-thumb" src="assets/image-66a7e60c62.jpg" alt="Lead dashboard demo" loading="lazy" decoding="async">
-        </div>
-        <div class="detail" id="leadMore" hidden>
-          <ul>
-            <li><strong>Overview:</strong> six KPIs (leads, follow-ups, active pipeline, schedule, view and drop rates) and four insight cards that jump straight to the detail.</li>
-            <li><strong>Listings:</strong> leads lost to expired listings, active listings drawing under half the median enquiries, and every property broken down by stage.</li>
-            <li><strong>Platforms &amp; timing:</strong> a scorecard per listing website (schedule, view and drop rates) and average leads by weekday.</li>
-            <li><strong>Pipeline:</strong> every customer in exactly one stage, from Scheduled and Viewed to Drop, plus what Pending leads are waiting on and conversion by property.</li>
-            <li><strong>People:</strong> repeat customers and hot buyers (3+ enquiries, or a repeat in the last 14 days) as a call list, and repeat co-broking agents.</li>
-            <li><strong>Reasons:</strong> free-text follow-up notes, typos included, grouped so drop reasons can be counted.</li>
-            <li><strong>Listings view:</strong> one place for every property's details, photos, videos and running notes.</li>
-          </ul>
-        </div>
-        <div class="embed" id="leadEmbed" hidden>
-          <iframe loading="lazy" data-src="assets/demo-48a5e99d3e.html" title="Lead dashboard demo with sample data" class="f-demo"></iframe>
-        </div>
-        <p class="project-note">The demo runs on invented sample data. No real client, property or lead information is shown, and the live tool itself stays private.</p>
-      </article>
+
 
       <article class="project proj-item" id="p-rem" data-key="rem">
-        <span class="project-index">Project 03</span>
-        <h3 class="project-title">Remittance Cost Dashboard: The Price of Sending Money Home</h3>
-        <div class="tags"><span class="tag">Agentic AI</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag plum">Groundwork for my master's thesis</span></div>
-        <p class="pbi-q">A family abroad sends $200 home. How much is lost on the way, and which route loses the least?</p>
-        <p>A Power BI dashboard on World Bank price data: 204,469 price quotes for sending money into 13 countries in South and Southeast Asia, from 2016 to 2025. It measures each route against the UN target of a 3% sending cost, and shows which channel, sending country and provider brings the cost closest to it.</p>
-        <p>This is the first step of my master's thesis on choosing payment methods for international customers, with South Asia and Vietnam as the case. It runs on sample data and is not the final thesis product.</p>
+        <span class="project-index">Project 06 · December 2026</span>
+        <h3 class="project-title">$200 sent home. $7.14 lost on the way.</h3>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">World Bank data</span><span class="tag plum">Made with Clarilytics</span></div>
+        <p class="pbi-q">A family member abroad sends $200 home. How much is lost on the way, and why?</p>
+        <p>A nurse in Singapore or a driver in Kuwait sends part of the salary home. A fee is taken, and then the exchange rate takes a little more. The UN has set a target for the two together: below 3% of the amount by 2030 (Sustainable Development Goal 10.c). I measured how far 13 countries in South and Southeast Asia are from that goal.</p>
+        <p><b>Where the idea came from.</b> It came up while I was researching for my master's thesis, although this is not the thesis case. And while reading the World Bank's own remittance dashboard, I had a business question of my own. So I treated it as a business case: in the scenario, the Head of Product of a transfer service asks where a low-fee service could make a difference.</p>
+        <p>In the thesis itself, I use Clarilytics to handle the Current State Analysis gate.</p>
         <div class="pbi-kpis" aria-label="Headline numbers">
-          <div><span>Typical cost to send $200</span><b>4.08%</b></div>
-          <div><span>Rest of the world</span><b>5.68%</b></div>
-          <div><span>Price offers under 3%</span><b>1 in 3</b></div>
-          <div><span>Lost to costs each year</span><b>≈ $8.1bn</b></div>
+          <div><span>Typical cost, 2025</span><b>3.57%</b></div>
+          <div><span>UN goal for 2030</span><b>3%</b></div>
+          <div><span>Offers at 3% or less, 2025</span><b>39.5%</b></div>
+          <div><span>Price offers measured</span><b>75,592</b></div>
         </div>
-        <p class="pbi-small">Typical = median. The $8.1bn is a rough estimate: money received by the 13 countries ($341bn) × typical cost.</p>
-        <figure class="pbi-shot pbi-home"><img class="project-thumb" src="assets/rem-01-home.jpg" alt="Home page of the remittance cost dashboard: 'The price of sending money home', with headline numbers and a contents list of six pages" loading="lazy" decoding="async"><figcaption>The dashboard's home page.</figcaption></figure>
-        <div class="pv" aria-label="Dashboard pages">
-          <div class="pv-tabs" role="tablist"><button role="tab" aria-selected="true" data-i="0">Overview</button><button role="tab" aria-selected="false" data-i="1">Channel</button><button role="tab" aria-selected="false" data-i="2">Corridor</button><button role="tab" aria-selected="false" data-i="3">Breakdown</button><button role="tab" aria-selected="false" data-i="4">Provider</button><button role="tab" aria-selected="false" data-i="5">Detail</button></div>
-          <div class="pv-stage"><figure class="pv-page on" data-i="0"><img class="project-thumb" src="assets/rem-02-overview.jpg" alt="Overview page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Are costs falling toward the 3% target?</figcaption></figure><figure class="pv-page" data-i="1"><img class="project-thumb" src="assets/rem-03-channel.jpg" alt="Channel page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Which way of sending is cheapest?</figcaption></figure><figure class="pv-page" data-i="2"><img class="project-thumb" src="assets/rem-04-corridor.jpg" alt="Corridor page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Where should the money be sent from?</figcaption></figure><figure class="pv-page" data-i="3"><img class="project-thumb" src="assets/rem-05-breakdown.jpg" alt="Breakdown page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>What is the cost made of, and what is at stake?</figcaption></figure><figure class="pv-page" data-i="4"><img class="project-thumb" src="assets/rem-06-provider.jpg" alt="Provider page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Which providers charge the least?</figcaption></figure><figure class="pv-page" data-i="5"><img class="project-thumb" src="assets/rem-07-detail.jpg" alt="Detail page of the remittance cost dashboard" loading="lazy" decoding="async"><figcaption>Explore every quote by date, channel and country</figcaption></figure></div>
-        </div>
-
-        <h4 class="pbi-h">How it was made: an agentic AI workflow with checkpoints</h4>
-        <p>I used an agentic BI workflow that moves from a CSV to a Power BI report in five stages. AI agents do the work at each stage, and a separate reviewer agent checks the result against a written list of pass criteria before the next stage starts, so no agent marks its own work. My part was to set what the dashboard had to answer, review and approve each stage, and check the numbers and design of the final report.</p>
-        <ol class="pipe" aria-label="Pipeline stages">
-          <li><b>Requirements</b><span>Who uses it, which decisions, the 3% target, rules for outliers</span></li>
-          <li><b>Data exploration</b><span>Profiled 204,469 rows, flagged 5,134 unusual quotes instead of dropping them</span></li>
-          <li><b>Analysis</b><span>Framed the question, built an issue tree and tested hypotheses, chose the KPIs</span></li>
-          <li><b>Dashboard spec</b><span>Every page, visual, measure and filter written down before building</span></li>
-          <li><b>Build</b><span>Generated the Power BI project (.pbip) with its data model and DAX measures</span></li>
-        </ol>
-        <p class="pbi-small">Each arrow is a checkpoint: a stage is done only when it passes review.</p>
+        <p class="pbi-small">Typical = median, the middle offer. 75,592 offers into the 13 countries, 2016 to 2025, out of 204,469 in the survey.</p>
+        <figure class="pbi-shot pbi-home"><img class="project-thumb" src="assets/rm13-home.jpg" alt="Home page of the Power BI dashboard: 6.98 dollars of every 200 are lost in the third quarter of 2025, and a line from 2016 to 2025" loading="lazy" decoding="async"><figcaption><b class="tbr">Draft picture, to be replaced</b> The dashboard's home page. It shows the latest quarter, July to September 2025: $6.98. The $7.14 is for all of 2025.</figcaption></figure>
 
         <h4 class="pbi-h">What I found</h4>
         <ol class="pbi-findings">
           <li>
-            <h5>Cheaper than the rest of the world, but not at the target yet</h5>
-            <p><b>What I saw:</b> the typical cost of sending $200 fell from 4.88% in 2016 to 3.57% in 2025, and it is lower than the 5.68% elsewhere. It is still above 3%, and only about 1 in 3 price offers is under it.</p>
-            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f1-trend.jpg" alt="Typical cost of sending $200 into the focus countries, 2016 to 2025, falling from 4.88% to 3.57% against a 3% target line" loading="lazy" decoding="async"></div>
+            <h5>The price is falling, but no year has reached the goal</h5>
+            <p>The typical cost fell from 4.88% in 2016 to 3.57% in 2025. It was below the rest of the world in every year. Cheap offers are growing too: 39.5% cost 3% or less in 2025, up from 23.1% in 2016. But that still leaves most offers above the goal.</p>
+            <div class="rmc"><svg class="wide" viewBox="0 0 700 380" font-size="14" role="img" aria-label="Median cost of sending 200 dollars by year. The 13 countries fall from 4.88% in 2016 to 3.57% in 2025. The rest of the world falls from 6.61% to 4.70%. The target is 3%."><path d="M39.199999999999996 349.2H641.2" stroke="#E3E9EE" /><text x="31.199999999999996" y="354.1" text-anchor="end" fill="#4C5967">2%</text><path d="M39.199999999999996 283.3H641.2" stroke="#C2183C" stroke-dasharray="6 5" stroke-width="2"/><text x="31.199999999999996" y="288.2" text-anchor="end" fill="#4C5967">3%</text><path d="M39.199999999999996 217.4H641.2" stroke="#E3E9EE" /><text x="31.199999999999996" y="222.3" text-anchor="end" fill="#4C5967">4%</text><path d="M39.199999999999996 151.4H641.2" stroke="#E3E9EE" /><text x="31.199999999999996" y="156.3" text-anchor="end" fill="#4C5967">5%</text><path d="M39.199999999999996 85.5H641.2" stroke="#E3E9EE" /><text x="31.199999999999996" y="90.4" text-anchor="end" fill="#4C5967">6%</text><path d="M39.199999999999996 19.6H641.2" stroke="#E3E9EE" /><text x="31.199999999999996" y="24.5" text-anchor="end" fill="#4C5967">7%</text><text x="39.2" y="373.0" text-anchor="middle" fill="#4C5967">2016</text><text x="239.9" y="373.0" text-anchor="middle" fill="#4C5967">2019</text><text x="440.5" y="373.0" text-anchor="middle" fill="#4C5967">2022</text><text x="641.2" y="373.0" text-anchor="middle" fill="#4C5967">2025</text><path d="M39.2 45.3L106.1 55.2L173.0 58.5L239.9 68.4L306.8 85.5L373.6 111.9L440.5 126.4L507.4 137.6L574.3 138.3L641.2 171.2" fill="none" stroke="#80838A" stroke-width="3" stroke-linejoin="round"/><circle cx="39.2" cy="45.3" r="4.5" fill="#80838A"/><circle cx="641.2" cy="171.2" r="4.5" fill="#80838A"/><text x="47.2" y="35.5" fill="#80838A" font-weight="600">Rest of world 6.61%</text><text x="651.2" y="176.1" fill="#80838A" font-weight="600">4.70%</text><path d="M39.2 159.4L106.1 164.6L173.0 171.2L239.9 196.9L306.8 212.1L373.6 237.1L440.5 237.1L507.4 227.2L574.3 224.0L641.2 245.7" fill="none" stroke="#2873AC" stroke-width="3" stroke-linejoin="round"/><circle cx="39.2" cy="159.4" r="4.5" fill="#2873AC"/><circle cx="641.2" cy="245.7" r="4.5" fill="#2873AC"/><text x="47.2" y="149.6" fill="#2873AC" font-weight="600">13 countries 4.88%</text><text x="651.2" y="250.6" fill="#2873AC" font-weight="600">3.57%</text><text x="47.2" y="301.5" fill="#A5163A" font-weight="600">Target 3%</text></svg><svg class="tall" viewBox="0 0 360 360" font-size="12.5" role="img" aria-label="Median cost of sending 200 dollars by year. The 13 countries fall from 4.88% in 2016 to 3.57% in 2025. The rest of the world falls from 6.61% to 4.70%. The target is 3%."><path d="M35.0 332.5H307.5" stroke="#E3E9EE" /><text x="27.0" y="336.9" text-anchor="end" fill="#4C5967">2%</text><path d="M35.0 269.5H307.5" stroke="#C2183C" stroke-dasharray="6 5" stroke-width="2"/><text x="27.0" y="273.9" text-anchor="end" fill="#4C5967">3%</text><path d="M35.0 206.5H307.5" stroke="#E3E9EE" /><text x="27.0" y="210.9" text-anchor="end" fill="#4C5967">4%</text><path d="M35.0 143.5H307.5" stroke="#E3E9EE" /><text x="27.0" y="147.9" text-anchor="end" fill="#4C5967">5%</text><path d="M35.0 80.5H307.5" stroke="#E3E9EE" /><text x="27.0" y="84.9" text-anchor="end" fill="#4C5967">6%</text><path d="M35.0 17.5H307.5" stroke="#E3E9EE" /><text x="27.0" y="21.9" text-anchor="end" fill="#4C5967">7%</text><text x="35.0" y="353.8" text-anchor="middle" fill="#4C5967">2016</text><text x="125.8" y="353.8" text-anchor="middle" fill="#4C5967">2019</text><text x="216.7" y="353.8" text-anchor="middle" fill="#4C5967">2022</text><text x="307.5" y="353.8" text-anchor="middle" fill="#4C5967">2025</text><path d="M35.0 42.1L65.3 51.5L95.6 54.7L125.8 64.1L156.1 80.5L186.4 105.7L216.7 119.6L246.9 130.3L277.2 130.9L307.5 162.4" fill="none" stroke="#80838A" stroke-width="3" stroke-linejoin="round"/><circle cx="35.0" cy="42.1" r="4.5" fill="#80838A"/><circle cx="307.5" cy="162.4" r="4.5" fill="#80838A"/><text x="43.0" y="33.3" fill="#80838A" font-weight="600">Rest of world 6.61%</text><text x="317.5" y="166.8" fill="#80838A" font-weight="600">4.70%</text><path d="M35.0 151.1L65.3 156.1L95.6 162.4L125.8 187.0L156.1 201.5L186.4 225.4L216.7 225.4L246.9 215.9L277.2 212.8L307.5 233.6" fill="none" stroke="#2873AC" stroke-width="3" stroke-linejoin="round"/><circle cx="35.0" cy="151.1" r="4.5" fill="#2873AC"/><circle cx="307.5" cy="233.6" r="4.5" fill="#2873AC"/><text x="43.0" y="142.3" fill="#2873AC" font-weight="600">13 countries 4.88%</text><text x="317.5" y="238.0" fill="#2873AC" font-weight="600">3.57%</text><text x="43.0" y="285.8" fill="#A5163A" font-weight="600">Target 3%</text></svg></div>
+            <p class="pbi-small">Median cost of sending $200, in % of the amount.</p>
           </li>
           <li>
-            <h5>The gap sits in a few countries, not everywhere</h5>
-            <p><b>What I saw:</b> sending to Lao PDR or Cambodia costs about 16% and 15%, almost 13 points above the target. Vietnam is 2 points above, and in Pakistan 46% of offers are already under 3%.</p>
-            <p><b>What it means:</b> one regional average hides very different situations, so each country needs its own answer.</p>
-            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f2-gap.jpg" alt="Gap to the 3% target by country: Lao PDR 12.96 points, Cambodia 12.16, Afghanistan 5.89, Myanmar 5.22, Thailand 2.76, Vietnam 2.15" loading="lazy" decoding="async"></div>
+            <h5>The fee is the larger part, with two exceptions</h5>
+            <p>A transfer has two prices: the fee you see, and the margin hidden in the exchange rate. On average the fee is 3.43 of 5.07 points. In Bangladesh and Afghanistan it is the other way round, so a “low fee” there can still be an expensive transfer.</p>
+            <div class="rmc"><div class="lg2"><span><i style="background:#2873AC"></i>Fee</span><span><i style="background:#C2183C"></i>Exchange rate margin</span></div><div class="crs"><div class="cr"><span>Pakistan</span><div class="cb"><i style="width:12.0%"></i><u style="width:9.7%"></u></div><b>2.6%</b></div><div class="cr"><span>Nepal</span><div class="cb"><i style="width:21.6%"></i><u style="width:8.9%"></u></div><b>3.7%</b></div><div class="cr"><span>Sri Lanka</span><div class="cb"><i style="width:26.0%"></i><u style="width:9.8%"></u></div><b>4.3%</b></div><div class="cr"><span>Philippines</span><div class="cb"><i style="width:27.4%"></i><u style="width:8.4%"></u></div><b>4.3%</b></div><div class="cr"><span>India</span><div class="cb"><i style="width:33.5%"></i><u style="width:9.9%"></u></div><b>5.2%</b></div><div class="cr"><span>Indonesia</span><div class="cb"><i style="width:28.9%"></i><u style="width:16.4%"></u></div><b>5.4%</b></div><div class="cr"><span>Vietnam</span><div class="cb"><i style="width:32.1%"></i><u style="width:15.4%"></u></div><b>5.7%</b></div><div class="cr"><span>Thailand</span><div class="cb"><i style="width:33.2%"></i><u style="width:16.7%"></u></div><b>6.0%</b></div><div class="cr few"><span>Myanmar<small>51 offers</small></span><div class="cb"><i style="width:53.8%"></i><u style="width:1.6%"></u></div><b>6.6%</b></div><div class="cr"><span>Bangladesh</span><div class="cb"><i style="width:23.9%"></i><u style="width:35.5%"></u></div><b>7.1%</b></div><div class="cr few"><span>Afghanistan<small>36 offers</small></span><div class="cb"><i style="width:32.7%"></i><u style="width:41.6%"></u></div><b>8.9%</b></div><div class="cr few"><span>Cambodia<small>41 offers</small></span><div class="cb"><i style="width:74.4%"></i><u style="width:10.5%"></u></div><b>10.2%</b></div><div class="cr few"><span>Laos<small>33 offers</small></span><div class="cb"><i style="width:83.5%"></i><u style="width:13.7%"></u></div><b>11.7%</b></div></div></div>
+            <p class="pbi-small">Average cost of sending $200 in 2025. The average is higher than the median, because a few offers are very expensive. Averages are used here because the two parts add up. Faded: fewer than 100 offers, shown but not ranked.</p>
           </li>
           <li>
-            <h5>How you send matters more than when you send</h5>
-            <p><b>What I saw:</b> a bank costs 7.37% against 3.77% for a money transfer operator, a gap of 3.6 points. Transfers that take 6 days or more cost 9.61%, next-day ones 3.59%. Over nine years the overall cost fell only about 1.3 points.</p>
-            <p><b>What it means:</b> a sender who picks the right channel today saves more than the market has improved in nine years.</p>
-            <div class="pbi-figs"><img class="project-thumb" src="assets/rem-f3-bank-mto.jpg" alt="Bank vs money transfer operator cost over time: banks stay around 7 to 8%, transfer operators fall toward 3%" loading="lazy" decoding="async"><img class="project-thumb" src="assets/rem-f3-speed.jpg" alt="Typical cost by speed: 3.59% next day up to 9.61% for 6 days or more" loading="lazy" decoding="async"></div>
+            <h5>Banks cost almost twice as much as transfer operators</h5>
+            <p>A bank costs 7.37%, and a money transfer operator 3.77%. Paying more does not buy speed: offers that arrive within an hour cost 4.04%, and offers that take two days 4.34%.</p>
+            <p>Both were predictions, written down with a pass mark before testing. Earlier research points the same way. A World Bank study of 119 country pairs found higher costs where banks have a larger share of the market.</p>
           </li>
           <li>
-            <h5>Where you send from changes the price</h5>
-            <p><b>What I saw:</b> sending from Kuwait (2.44%), Bahrain (2.70%), Singapore (2.87%) or the UAE (2.94%) already beats the 3% target.</p>
-            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f4-sending.jpg" alt="Cheapest sending countries: Kuwait 2.44%, Bahrain 2.70%, Singapore 2.87%, UAE 2.94%, Malaysia 3.20%, Spain 3.31%" loading="lazy" decoding="async"></div>
-          </li>
-          <li>
-            <h5>A low fee doesn't mean a cheap transfer</h5>
-            <p><b>What I saw:</b> the visible fee is about 65% of the cost. The rest is hidden in the exchange rate, which reaches almost half the cost for Afghanistan.</p>
-            <p><b>What it means:</b> comparing fees alone can point a sender, or a business choosing a payment method, to the wrong option.</p>
-            <div class="pbi-figs one"><img class="project-thumb" src="assets/rem-f5-fee-fx.jpg" alt="Visible fee vs hidden exchange-rate margin by country" loading="lazy" decoding="async"></div>
+            <h5>The route matters as much as the country</h5>
+            <p>All six of the most expensive routes start in Thailand. Look at two neighbours: from India to Nepal, $3.28 of $200 is lost. From Thailand to Laos, it is $31.92.</p>
+            <div class="rmc two"><div><b>India → Nepal</b><strong>1.64%</strong><dl><dt>Banks</dt><dd>1.65%</dd><dt>Operators</dt><dd>0.68%</dd></dl></div><div class="hi"><b>Thailand → Laos</b><strong>15.96%</strong><dl><dt>Banks</dt><dd>17.33%</dd><dt>Operators</dt><dd>4.11%</dd></dl></div></div>
+            <p class="pbi-small">Median cost of sending $200, all years.</p>
+            <p><b>Why?</b> On the Laos route, 320 of 492 offers come from banks, and the fee is 11.21 of the 12.52 points an average offer costs. With an operator, the same transfer drops to 4.11%. The survey does not say why banks in Thailand charge so much.</p>
           </li>
         </ol>
 
-        <aside class="next-step" aria-label="Next step">
-          <div class="ns-label">Next step · A live data source</div>
-          <p>The World Bank publishes this data through an API, but this version runs on CSV exports. Next I'll connect Power Query to the API directly, so the dashboard <b>refreshes itself each quarter</b> when new prices are published.</p>
-          <div class="ns-flow" aria-hidden="true"><span>Today: CSV export</span><i></i><span class="to">Next: World Bank API → Power Query → scheduled refresh</span></div>
-        </aside>
+        <h4 class="pbi-h">The dashboard</h4>
+        <p>The Power BI report has six pages, written for two readers: the Head of Product, who decides, and a pricing analyst, who needs the detail. It opens on the Overview here; the home page is the first tab.</p>
+        <div class="pv" aria-label="Dashboard pages">
+          <div class="pv-tabs" role="tablist"><button role="tab" aria-selected="false" data-i="0">Home</button><button role="tab" aria-selected="true" data-i="1">Overview</button><button role="tab" aria-selected="false" data-i="2">Offers</button><button role="tab" aria-selected="false" data-i="3">Cost parts</button><button role="tab" aria-selected="false" data-i="4">Detail</button><button role="tab" aria-selected="false" data-i="5">Trust</button></div>
+          <div class="pv-stage"><figure class="pv-page" data-i="0"><img class="project-thumb" src="assets/rm13-home.jpg" alt="Home page of the Power BI report" loading="lazy" decoding="async"><figcaption><b class="tbr">Draft picture, to be replaced</b> The home page: what $200 lost on the way in each year, and a list of the five pages. Its figures are for July to September 2025.</figcaption></figure><figure class="pv-page on" data-i="1"><img class="project-thumb" src="assets/rm13-overview-full.jpg" alt="Overview page of the Power BI report" loading="lazy" decoding="async"><figcaption><b class="tbr">Draft picture, to be replaced</b> For the decision: are costs falling toward 3%, and which countries and routes are cheapest? The large figures are for July to September 2025.</figcaption></figure><figure class="pv-page" data-i="2"><img class="project-thumb" src="assets/rm13-offers.jpg" alt="Offers page of the Power BI report" loading="lazy" decoding="async"><figcaption><b class="tbr">Draft picture, to be replaced</b> For the analyst: which kind of provider, speed and sending country costs least, and how banks and operators moved.</figcaption></figure><figure class="pv-page" data-i="3"><img class="project-thumb" src="assets/rm13-costparts.jpg" alt="Cost parts page of the Power BI report" loading="lazy" decoding="async"><figcaption><b class="tbr">Draft picture, to be replaced</b> What the price is made of: the fee and the exchange rate margin per country, and how far the average is from the median.</figcaption></figure><figure class="pv-page" data-i="4"><img class="project-thumb" src="assets/rm13-detail.jpg" alt="Detail page of the Power BI report" loading="lazy" decoding="async"><figcaption><b class="tbr">Draft picture, to be replaced</b> Every offer, with filters, ready to export.</figcaption></figure><figure class="pv-page" data-i="5"><img class="project-thumb" src="assets/rm13-trust.jpg" alt="Trust page of the Power BI report" loading="lazy" decoding="async"><figcaption><b class="tbr">Draft picture, to be replaced</b> Where each number comes from, and how my figures compare with published ones.</figcaption></figure></div>
+        </div>
 
-        <div class="btn-row">
-          <button class="btn small see-toggle" data-target="remMore" data-open-label="Details and next steps" data-close-label="Show less" aria-expanded="false">Details and next steps</button>
-        </div>
-        <h4 class="pbi-h detail-head">Details and next steps</h4>
-        <div class="detail" id="remMore" hidden>
-          <ul>
-            <li><strong>Data:</strong> World Bank Remittance Prices Worldwide (Q2 2016 – Q3 2025) and World Bank figures for money received per country. Costs are in % of the amount sent, for $200 and $500.</li>
-            <li><strong>Data quality:</strong> negative costs and costs above 100% are flagged and kept visible on the dashboard, not dropped silently. Medians are shown next to averages because the costs are skewed.</li>
-            <li><strong>Data model and DAX:</strong> a price table, a received-money table and a date table, with measures for typical and average cost, fee and exchange-rate share, offers under 3%, year-over-year change and gap to target.</li>
-            <li><strong>Report design:</strong> a home page with a contents list, six pages each answering one question, the 3% target line on every cost-over-time chart, and filters for country, region, provider type and channel.</li>
-            <li><strong>Next step for the thesis:</strong> narrow from countries to payment methods, comparing the cost and ease of each way a customer in these countries can pay.</li>
-          </ul>
-        </div>
-        <p class="project-note">Sample data for thesis groundwork, not a final product. Figures are typical (median) quoted prices from the World Bank survey, not actual transaction volumes.</p>
+        <h4 class="pbi-h">Can these numbers be trusted?</h4>
+        <p>I built this analysis twice. The first dashboard was made with an existing AI workflow. Then I ran the same 13 countries again from the raw data with my own tool. All 28 figures I compared are the same to two decimals.</p>
+        <p>I also compared 14 figures with published ones. One agrees directly. The other 13 differ for one reason: the World Bank's yearly figure per country covers July to September only, and mine covers the whole year. Counted their way, all 13 match.</p>
+
+        <h4 class="pbi-h">What I would tell the Head of Product</h4>
+        <ol class="rm-adv">
+          <li><b>Price at 3% or less.</b> Above that, a new service just joins the majority.</li>
+          <li><b>Cut the fee first.</b> In Bangladesh and Afghanistan, start with the exchange rate.</li>
+          <li><b>Beat the operators, not the banks.</b> They set the price a new service has to match.</li>
+        </ol>
+        <div class="detail rm-not"><strong>What this analysis does not say:</strong> where to launch first. The survey has prices, not amounts sent, so it cannot show the size of a market. These are also quoted prices, not what people really paid.</div>
+
+        <a class="rm-made" href="clarilytics.html"><span>Made with Clarilytics</span><b>How raw data became this report, in nine checked steps</b><i>Read the story →</i></a>
+        <p class="project-note">Personal project on public data. The company and the “Head of Product” are a made-up scenario, not a client. I directed the project and made the decisions; AI agents wrote the code. Sources: <a href="https://datacatalog.worldbank.org/search/dataset/0037898/remittance-prices-worldwide" target="_blank" rel="noopener">World Bank, Remittance Prices Worldwide</a>, 2016 Q2 to 2025 Q3, CC BY 4.0, analysed by me; <a href="https://data.worldbank.org/indicator/SI.RMT.COST.IB.ZS" target="_blank" rel="noopener">World Bank indicator SI.RMT.COST.IB.ZS</a>; <a href="https://sdgs.un.org/goals/goal10" target="_blank" rel="noopener">United Nations, SDG target 10.c</a>; <a href="https://documents1.worldbank.org/curated/en/730331468338938197/pdf/WPS5072.pdf" target="_blank" rel="noopener">Beck and Martínez Pería, 2009</a>, World Bank Policy Research Working Paper 5072.</p>
       </article>
 
       <article class="project proj-item" id="p-pbi" data-key="pbi">
-        <span class="project-index">Project 04</span>
+        <span class="project-index">Project 07 · October 2026</span>
         <h3 class="project-title">Power BI Sales Dashboard: Why Profit Fell</h3>
         <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data cleaning</span><span class="tag plum">Root-cause analysis</span></div>
         <p class="pbi-q">Orders held steady from July. So why did profit almost halve?</p>
@@ -1493,15 +1439,48 @@
         <p class="project-note">The company and data are fictional. The dashboards I built at Manulife (productivity, persistency and call metrics for 45+ customer service representatives) run on confidential data, so this project shows the same skills instead.</p>
       </article>
 
+      <article class="project proj-item" id="p-lead" data-key="lead">
+        <div class="project-top">
+          <div>
+            <span class="project-index">Project 08 · September 2026</span>
+            <h3 class="project-title">Real-Estate Lead Dashboard</h3>
+            <div class="tags"><span class="tag">Interactive demo</span><span class="tag soon">Hosted on Vercel</span><span class="tag soon">Side project · in progress</span></div>
+            <p>A side project I'm building for a friend who works as a lead realtor, to help him run his listings and leads in one place.</p>
+            <p>His listings are promoted on several property websites at once, so enquiries arrive from many places. The dashboard pulls them into one view with six tabs: daily leads and pipeline at a glance, listings losing leads because they expired or drawing little interest, a scorecard per website with the busiest weekdays, the customer pipeline from enquiry to viewing, a call list of repeat and hot buyers, and the reasons leads drop.</p>
+            <div class="btn-row">
+              <button class="btn small see-toggle" data-target="leadEmbed" data-open-label="Try the demo" data-close-label="Hide the demo" aria-expanded="false">Try the demo</button>
+              <button class="btn small ghost see-toggle" data-target="leadMore" data-open-label="What it does" data-close-label="Show less" aria-expanded="false">What it does</button>
+            </div>
+            <p class="demo-hint"><span aria-hidden="true">👆</span> In the demo, <strong>click through the 6 tabs</strong> (Overview → Reasons) and switch to <strong>Listings</strong> at the top. Each tab is a different view of the same leads.</p>
+          </div>
+          <img class="project-thumb" src="assets/image-66a7e60c62.jpg" alt="Lead dashboard demo" loading="lazy" decoding="async">
+        </div>
+        <div class="detail" id="leadMore" hidden>
+          <ul>
+            <li><strong>Overview:</strong> six KPIs (leads, follow-ups, active pipeline, schedule, view and drop rates) and four insight cards that jump straight to the detail.</li>
+            <li><strong>Listings:</strong> leads lost to expired listings, active listings drawing under half the median enquiries, and every property broken down by stage.</li>
+            <li><strong>Platforms &amp; timing:</strong> a scorecard per listing website (schedule, view and drop rates) and average leads by weekday.</li>
+            <li><strong>Pipeline:</strong> every customer in exactly one stage, from Scheduled and Viewed to Drop, plus what Pending leads are waiting on and conversion by property.</li>
+            <li><strong>People:</strong> repeat customers and hot buyers (3+ enquiries, or a repeat in the last 14 days) as a call list, and repeat co-broking agents.</li>
+            <li><strong>Reasons:</strong> free-text follow-up notes, typos included, grouped so drop reasons can be counted.</li>
+            <li><strong>Listings view:</strong> one place for every property's details, photos, videos and running notes.</li>
+          </ul>
+        </div>
+        <div class="embed" id="leadEmbed" hidden>
+          <iframe loading="lazy" data-src="assets/demo-48a5e99d3e.html" title="Lead dashboard demo with sample data" class="f-demo"></iframe>
+        </div>
+        <p class="project-note">The demo runs on invented sample data. No real client, property or lead information is shown, and the live tool itself stays private.</p>
+      </article>
+
       <article class="project hobby proj-item" id="p-vocab" data-key="vocab">
-        <span class="project-index">Hobby project</span>
+        <span class="project-index">Project 05 · Personal project</span>
         <div class="project-top">
           <div>
             <h3 class="project-title">Finnish Vocabulary App</h3>
             <div class="tags"><span class="tag">Open to everyone</span><span class="tag soon">Hosted on Vercel</span><span class="tag soon">Updated often</span></div>
             <blockquote class="quote">“How can you study Finnish without knowing the vocabulary?”<cite>— my Finnish teacher</cite></blockquote>
-            <p>My Finnish A1.2 course at Metropolia has frequent vocabulary tests. I turned the teacher's glossaries into a web app, hosted on Vercel, that I can study with on my phone anywhere — and hear every word and sentence pronounced in Finnish.</p>
-            <p>I use it the most, and my classmates use it too. They send feedback through a form inside the app, and I upgrade it often: what started as flashcards now covers dialogues, numbers and oral-test practice.</p>
+            <p>My Finnish course at Metropolia has frequent vocabulary tests. I turned the teacher's glossaries into a web app that I can study with on my phone anywhere, and hear every word and sentence in Finnish.</p>
+            <p>I use it the most, and my classmates use it too. They send feedback through a form inside the app, and I upgrade it often. What started as flashcards now has five tabs: 312 course words, word groups for numbers, time, weather and shopping, 9 dialogues, the 26 oral-test questions, and a grammar tab with 12 topics and quizzes for the final exam.</p>
             <div class="btn-row">
               <a class="btn small" href="https://suomi-vocab-app.vercel.app/" target="_blank" rel="noopener">Open the app</a>
               <button class="btn small ghost see-toggle" data-target="vocabMore" data-open-label="What it does" data-close-label="Show less" aria-expanded="false">What it does</button>
@@ -1512,33 +1491,14 @@
               <source src="assets/video-6a9fd767fd.mp4" type="video/mp4">
               <source src="assets/video-3d6290d1b6.webm" type="video/webm">
             </video>
-            <figcaption>Real screen recording · Study → Talk → Words → Oral test → Progress</figcaption>
+            <figcaption>Real screen recording, made before the Grammar tab was added</figcaption>
           </figure>
         </div>
         <div class="detail" id="vocabMore" hidden>
-          <ul>
-            <li><strong>Study:</strong> flashcards, multiple-choice quiz and typed answers, plus a "Focus words" round for the words I got wrong last time.</li>
-            <li><strong>Listen:</strong> a 🔊 button on every word, sentence and dialogue line plays it in Finnish.</li>
-            <li><strong>Talk:</strong> short practice dialogues where each course word can be tapped for its meaning and sound, and practice for numbers, prices and time.</li>
-            <li><strong>Oral test:</strong> the teacher's 26 basic questions with spoken forms, example answers and a random-5 drill.</li>
-            <li><strong>Progress:</strong> every word has a level, and weak words come back more often until they're mastered.</li>
-            <li>Works offline and installs on a phone like a normal app.</li>
-          </ul>
+          <ul><li><strong>Study:</strong> flashcards, a quiz and typed answers, plus a "Focus words" round for the words I got wrong last time.</li><li><strong>Words:</strong> the glossary with search and the teacher's Wordwall games, and sections for numbers and time, calendar and weather, describing things, and shopping.</li><li><strong>Talk:</strong> 9 dialogues where each course word can be tapped for its meaning and sound, and the 26 oral-test questions with example answers.</li><li><strong>Grammar:</strong> 12 topics from the lesson slides with tables, examples and practice quizzes. The 7 topics of the final exam are marked.</li><li><strong>Progress:</strong> every word has a level, and weak words come back until they are mastered. Progress and grammar scores can be synced across devices with a name and PIN.</li><li><strong>Listen anywhere:</strong> a 🔊 button on every word, sentence and dialogue line. It works offline and installs on a phone like a normal app.</li></ul>
         </div>
       </article>
 
-      <article class="project proj-item" id="p-poster-item" data-key="poster">
-        <span class="project-index">Work sample</span>
-        <div class="sample-row" id="p-poster">
-        <div class="sample-thumb"><img class="project-thumb" src="assets/image-16c8dbcc20.jpg" alt="Monthly agency contest poster, company branding blurred" loading="lazy" decoding="async"></div>
-        <div>
-          <h3>Monthly agency contest poster</h3>
-          <p>Concept, copy, and layout direction for a recurring monthly sales-contest poster distributed to the agency sales force, produced using AI image-generation tools as part of the contest communications package I ran alongside program memorandums and training decks.</p>
-          <p>Designed to follow brand guidelines throughout, even though AI tools were used to generate the artwork. Company branding is blurred here for public sharing.</p>
-          <a href="sun-life.html#tools">See how it fits into the contest process</a>
-        </div>
-      </div>
-      </article>
     </div>
 
     <nav class="proj-pager" aria-label="More projects"><a class="proj-back" href="#projects">← All projects</a><a class="proj-next" href="#projects"></a></nav>
@@ -1547,15 +1507,15 @@
 
   <!-- =================== SKILLS & EDUCATION =================== -->
   <section class="tabpanel" id="tab-skills">
-    <div class="page-band band-skills"><div class="photo-bg" style="background-image:url(assets/image-c79e665b61.jpg)"></div>
+    <div class="page-band band-skills"><div class="photo-bg" style="background-image:url(assets/photo-market-wide.jpg)"></div>
       <div class="page-band-inner">
         <h2 class="section-title">Skills &amp; tools</h2>
-        <p class="section-lede">The tools I use, how I work, and what I'm studying now.</p>
+        <p class="section-lede">The tools I use, how I work with AI agents every day, and what I'm studying now.</p>
       </div>
     </div>
-    <div class="skill-cards"><div class="sk"><h3>Data &amp; reporting</h3><ul class="sk-chips"><li>Power BI</li><li>Tableau</li><li>SQL</li><li>Microsoft Access</li><li>VBA (Excel)</li><li>Power Automate</li></ul></div><div class="sk"><h3>Domain</h3><ul class="sk-chips"><li>KPI/performance reporting</li><li>UAT &amp; report validation</li><li>Incentive program design &amp; cost tracking</li><li>Insurance industry</li></ul></div><div class="sk"><h3>Ways of working</h3><ul class="sk-chips"><li>Agile methodology</li><li>Cross-functional stakeholder management</li><li>Budget control</li><li>Strategic planning</li></ul></div><div class="sk"><h3>Applied AI &amp; self-study</h3><p>I learn by building: I pick a real problem from work or study and use AI tools to plan, build and launch a working web app for it, then keep improving it from users' feedback. So far: a Finnish vocabulary app my classmates use, and a lead dashboard for a friend's real-estate business — both hosted on Vercel.</p></div><div class="sk"><h3>Web &amp; app tools</h3><ul class="sk-chips"><li>GitHub</li><li>Vercel</li><li>Supabase</li><li>Google Sheets API</li><li>HTML/CSS/JavaScript (AI-assisted)</li></ul></div><div class="sk sk-lang"><h3>Languages</h3><ul class="lang-list">
+    <div class="skill-cards"><div class="sk"><h3>Data &amp; reporting</h3><ul class="sk-chips"><li>Power BI</li><li>Tableau</li><li>SQL</li><li>Microsoft Access</li><li>VBA (Excel)</li><li>Power Automate</li></ul></div><div class="sk"><h3>Domain</h3><ul class="sk-chips"><li>KPI/performance reporting</li><li>UAT &amp; report validation</li><li>Incentive program design &amp; cost tracking</li><li>Insurance industry</li></ul></div><div class="sk"><h3>Ways of working</h3><ul class="sk-chips"><li>Agile methodology</li><li>Cross-functional stakeholder management</li><li>Budget control</li><li>Strategic planning</li></ul></div><div class="sk sk-ai"><h3>Agentic AI in my daily work</h3><p>I work with AI agents the way I work with a report: I write the rules first, an independent check grades the result, and I approve it.</p><ul class="sk-list"><li><b>Multi-step agent workflows</b> with written pass lists and an independent evaluator: <a href="clarilytics.html">Clarilytics</a>, <a href="formulette-lab.html">Formulette Lab</a></li><li><b>Web apps built with AI coding agents</b>, then improved from users' feedback: <a href="#projects/vocab" data-goto="projects" data-project="vocab">Finnish app</a>, <a href="#projects/lead" data-goto="projects" data-project="lead">lead dashboard</a></li><li><b>Repeating admin tasks automated</b> in my part-time job</li><li><b>Time and token use tracked per step</b>, to see what each check costs</li></ul><ul class="sk-chips"><li>AI coding agents</li><li>Agent rules and pass lists</li><li>Evaluator checks</li><li>Python and DuckDB SQL, written by agents, reviewed by me</li></ul></div><div class="sk"><h3>Web &amp; app tools</h3><ul class="sk-chips"><li>GitHub</li><li>Vercel</li><li>Supabase</li><li>Google Sheets API</li><li>HTML/CSS/JavaScript (AI-assisted)</li></ul></div><div class="sk sk-lang"><h3>Languages</h3><ul class="lang-list">
 <li><b>English</b><span>IELTS 6.5 · TOEIC 800+</span></li>
-<li><b>Finnish</b><span>A1.2, studying at Metropolia · practising with a <a href="https://suomi-vocab-app.vercel.app/" target="_blank" rel="noopener">vocabulary app I built</a></span></li>
+<li><b>Finnish</b><span>A1 completed, now studying toward A2 at Metropolia · practising with a <a href="https://suomi-vocab-app.vercel.app/" target="_blank" rel="noopener">vocabulary app I built</a></span></li>
 <li><b>Vietnamese</b><span>Native</span></li>
 </ul></div></div>
 
@@ -1568,7 +1528,7 @@
           <div class="ed-degree">Master of Engineering</div>
           <div class="ed-field">Business Informatics</div>
           <div class="ed-school">Metropolia University of Applied Sciences</div>
-          <p class="ed-note">Specializing in data-driven business systems, digital transformation, and applied AI – building on 5+ years of hands-on BI/reporting experience in financial services.</p>
+          <p class="ed-note">Data-driven business systems, digital transformation and applied AI.</p>
         </article>
         <article class="ed-item">
           <span class="ed-year" aria-hidden="true">2017</span>
@@ -1636,7 +1596,7 @@ function switchTab(tab, opts={}){
 }
 
 // Projects: card overview, one project open at a time (#projects/calc ...)
-const PROJ = [...document.querySelectorAll('.proj-card')].map(c => c.dataset.key);
+const PROJ = [...document.querySelectorAll('.proj-card[data-key]')].map(c => c.dataset.key);
 let openProj = null;
 function showProject(key){
   const tab = document.getElementById('tab-projects');
@@ -1737,11 +1697,12 @@ function route(first){
   const h = location.hash.replace('#','');
   if(h === 'contact'){ if(first) switchTab('home', {keepScroll:true}); setTimeout(()=>document.getElementById('contact').scrollIntoView(), 50); return; }
   const [tab, sub] = h.split('/');
+  if(sub === 'calc' || sub === 'poster'){ location.replace('sun-life.html#tools'); return; } // old links: both now live in the case study
   if(tab === 'projects'){ switchTab('projects', {keepHash:true, keepScroll:true}); showProject(sub || null); if(!sub && first) window.scrollTo({top:0}); }
   else if(TABS.includes(tab) || first) switchTab(tab || 'home');
 }
 route(true);
-openRole('sunlife', false);
+openRole('now', false);
 window.addEventListener('hashchange', () => route(false));
 
 // Resize embedded demos to their content height

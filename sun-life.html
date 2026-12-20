@@ -161,6 +161,12 @@
   .lightbox.on{display:flex;}
   .lightbox img{max-height:92vh; max-width:92vw; border-radius:10px;}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} .team{transition:none;} }
+
+  .more{border-top:1px solid var(--line); background:var(--paper-alt); margin-top:40px;} .more .wrap{padding-top:22px; padding-bottom:22px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px;} .more h2{font-size:1.05rem; margin:0 6px 0 0;}
+  .more-list{display:flex; flex-wrap:wrap; gap:8px; flex:1;} .more-list a{display:inline-flex; align-items:center; gap:8px; background:#fff; border:1px solid var(--line); border-radius:999px; padding:4px 12px 4px 4px; font-size:0.86rem; font-weight:600; color:var(--ink); text-decoration:none;} .more-list a:hover{border-color:var(--dark);} .more-list img{width:28px; height:28px; border-radius:50%; object-fit:cover; object-position:top left;}
+  .more-all{background:var(--dark); color:#fff !important; border-radius:999px; padding:9px 18px; font-size:0.88rem; font-weight:600; text-decoration:none; white-space:nowrap;} .more + .cta{margin-top:0;} @media (max-width:640px){ .more h2{flex-basis:100%;} .more-list{flex-basis:100%;} }
+
+  .cover{margin:22px 0 0; max-width:620px;} .cover img{border-radius:16px;} .cover figcaption{font-size:0.84rem; color:var(--ink-soft); margin-bottom:8px;} .cover img{width:100%; height:auto; display:block;}
 </style>
 </head>
 <body>
@@ -187,6 +193,7 @@
     <div class="fact"><b>5</b><span>steps in every contest, from plan to payout</span></div>
     <div class="fact"><b>Nationwide</b><span>rollout of every contest's rules and materials</span></div>
   </div>
+  <figure class="cover"><figcaption>Every contest went through these five steps.</figcaption><img src="assets/cover-sunlife-steps.jpg" alt="The five steps of every contest: plan and budget, approve, launch, track, pay out." width="1120" height="210"></figure>
 </header>
 
 <div class="wrap chapters">
@@ -306,6 +313,7 @@
   </div>
 </div>
 
+<section class="more" aria-label="Other projects"><div class="wrap"><h2>More projects</h2><nav class="more-list"><a href="clarilytics.html"><img src="assets/clr-card.jpg" alt="" loading="lazy" decoding="async">Clarilytics</a><a href="index.html#projects/rem"><img src="assets/rm13-home.jpg" alt="" loading="lazy" decoding="async">Remittance dashboard</a><a href="index.html#projects/pbi"><img src="assets/image-23ab9ba1cb.jpg" alt="" loading="lazy" decoding="async">Sales dashboard</a><a href="index.html#projects/lead"><img src="assets/image-66a7e60c62.jpg" alt="" loading="lazy" decoding="async">Real-estate lead dashboard</a><a href="formulette.html"><img src="assets/fml-hero.jpg" alt="" loading="lazy" decoding="async">Formulette</a></nav><a class="more-all" href="index.html#projects">All projects →</a></div></section>
 <div class="cta" id="contact">
   <div class="wrap inner">
     <div>
