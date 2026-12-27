@@ -1039,7 +1039,7 @@
   .ns-flow i::after{content:""; position:absolute; right:-1px; top:-4px; width:8px; height:8px; border-top:2px solid #F2C9D6; border-right:2px solid #F2C9D6; transform:rotate(45deg);}
 
   /* ---------- Projects 2026-12-21: two case studies, three dashboards, hobbies ---------- */
-  .proj-first-title{margin:0 0 14px;} .proj-overview > .proj-two{grid-template-columns:repeat(2,1fr);} .proj-two .proj-card .ci{aspect-ratio:16/9.4;} .proj-two .proj-card .ccap .ct{font-size:1.5rem;} @media (max-width:600px){ .proj-overview > .proj-two{grid-template-columns:1fr;} .proj-two .proj-card .ccap .ct{font-size:1.28rem;} }
+  .proj-first-title{margin:0 0 14px;} .proj-cases .proj-card .ci img{object-position:left top;} .proj-overview > .proj-two{grid-template-columns:repeat(2,1fr);} .proj-two .proj-card .ci{aspect-ratio:16/9.4;} .proj-two .proj-card .ccap .ct{font-size:1.5rem;} @media (max-width:600px){ .proj-overview > .proj-two{grid-template-columns:1fr;} .proj-two .proj-card .ccap .ct{font-size:1.28rem;} }
   .tbr{background:#FFE9A8; color:#5A4300 !important; font-weight:600; border-radius:6px; padding:2px 8px;}
   .rmc{background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; margin:12px 0 6px; max-width:760px;} .rmc svg{width:100%; height:auto;} .rmc svg text{font-family:'IBM Plex Sans',sans-serif;} .rmc .wide{display:block;} .rmc .tall{display:none;} @media (max-width:560px){ .rmc{padding:12px;} .rmc .wide{display:none;} .rmc .tall{display:block;} }
   .lg2{display:flex; gap:18px; font-size:0.84rem; margin-bottom:10px;} .lg2 i{display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px;} .crs{display:grid; gap:7px;} .cr{display:grid; grid-template-columns:100px 1fr 48px; gap:10px; align-items:center; font-size:0.86rem;} .cr small{display:block; font-size:0.74rem; color:#66574F;} .cr > b{text-align:right; color:var(--ink);} .rmc .cb{display:flex; gap:2px; height:18px;} .rmc .cb i{background:#2873AC; border-radius:2px;} .rmc .cb u{background:#C2183C; border-radius:2px;} .rmc .few .cb{opacity:.4;}
@@ -1148,7 +1148,7 @@
           <div class="portrait"><img fetchpriority="high" src="assets/image-695032774c.jpg" alt=""></div>
         </div>
       </div>
-      <div class="hero-stats"><a href="sun-life.html"><b>3,000+</b><span>sales agents covered by my monthly KPI reports</span><i>Sun Life case study →</i></a><a href="#experience" data-goto="experience" data-role="sunlife"><b>60%</b><span>less manual report prep after moving Excel reports into Tableau</span><i>Experience →</i></a><a href="clarilytics.html"><b>9</b><span>checked steps in my own analytics tool, built with AI agents</span><i>Clarilytics →</i></a><a href="#projects" data-goto="projects"><b>8</b><span>projects you can open on this site, from dashboards to tools</span><i>All projects →</i></a></div>
+      <div class="hero-stats"><a href="sun-life.html"><b>3,000+</b><span>sales agents covered by my monthly KPI reports</span><i>Sun Life case study →</i></a><a href="#experience" data-goto="experience" data-role="sunlife"><b>60%</b><span>less manual report prep after moving Excel reports into Tableau</span><i>Experience →</i></a><a href="clarilytics.html"><b>9</b><span>checked steps in my own analytics tool, built with AI agents</span><i>Clarilytics →</i></a><a href="#projects" data-goto="projects"><b>9</b><span>projects you can open on this site, from dashboards to tools</span><i>All projects →</i></a></div>
     </div>
 
 <div class="block hb hb-blush"><p class="kicker-h">What I can do</p><h2 class="section-title">Three things I do well</h2><div class="can band3"><article><span class="can-n">01</span><h3>Report and explain</h3><p>Turn raw data into reports that answer one question per page, and say what to do next.</p><p class="proof"><b>See it in</b> <a href="#projects/rem">Remittance dashboard</a> · <a href="#projects/pbi">Sales dashboard</a> · <a href="sun-life.html">Sun Life contests</a></p></article><article><span class="can-n">02</span><h3>Build tools people use</h3><p>When a report is not enough, I build the tool: a calculator, a lead dashboard, a study app.</p><p class="proof"><b>See it in</b> <a href="sun-life.html#tools">Income calculator</a> · <a href="#projects/lead">Lead dashboard</a> · <a href="#projects/vocab">Finnish app</a></p></article><article><span class="can-n">03</span><h3>Put AI agents to work, safely</h3><p>AI agents do the repeated steps. Independent checks grade them, and a person approves.</p><p class="proof"><b>See it in</b> <a href="clarilytics.html">Clarilytics</a> · <a href="formulette-lab.html">Formulette Lab</a> · <a href="formulette.html">Formulette</a></p></article></div></div>
@@ -1245,44 +1245,47 @@
     <div class="page-band band-proj"><div class="photo-bg" style="background-image:url(assets/image-65486420b5.jpg)"></div>
       <div class="page-band-inner">
         <h2 class="section-title">Projects</h2>
-        <p class="section-lede proj-lede">Two case studies, my own projects, and three dashboards. Click one to see how I built it and why.</p>
+        <p class="section-lede proj-lede">Three case studies, my own projects, and three dashboards. Click one to see how I built it and why.</p>
       </div>
     </div>
 
     <div class="proj-overview">
       <h3 class="group-title proj-first-title">Case studies</h3>
-      <div class="proj-grid proj-two">
+      <div class="proj-grid proj-cases">
         <a class="proj-card" style="--cc:#1F2A44" href="sun-life.html">
           <div class="ci"><img src="assets/cover-sunlife.jpg" alt="" loading="lazy"><span class="cnum">01</span><span class="ccap"><span class="ck">Work at Sun Life Vietnam · 2024 to 2026</span><span class="ct">Running sales contests for 3,000 agents</span></span></div>
           <div class="cb"><span class="cs">How a reporting role grew into owning national contests, and the income calculator and posters I built for the agents.</span><span class="cm"><span>Incentives</span><span>Budgeting</span><span>Calculator demo</span></span><span class="cgo">Read the story</span></div>
+        </a><a class="proj-card" style="--cc:#0F3F42" href="manulife-csc.html">
+          <div class="ci"><img src="assets/manulife/csr-0.jpg" alt="" loading="lazy"><span class="cnum">02</span><span class="ccap"><span class="ck">Work at Manulife Vietnam · 2023 to 2024</span><span class="ct">My department's first two Power BI reports</span></span></div>
+          <div class="cb"><span class="cs">Two Power BI reports and one Excel VBA file, built from scratch for a customer support center. Shown with made-up data.</span><span class="cm"><span>Power BI</span><span>SQL</span><span>Excel VBA</span></span><span class="cgo">Read the story</span></div>
         </a><a class="proj-card" style="--cc:#2A1B2E" href="clarilytics.html">
-          <div class="ci"><img src="assets/clr-card.jpg" alt="" loading="lazy"><span class="cnum">02</span><span class="ccap"><span class="ck">Own analytics tool · December 2026</span><span class="ct">Clarilytics: nine checked steps from raw data to a report</span></span></div>
+          <div class="ci"><img src="assets/clr-card.jpg" alt="" loading="lazy"><span class="cnum">03</span><span class="ccap"><span class="ck">Own analytics tool · December 2026</span><span class="ct">Clarilytics: nine checked steps from raw data to a report</span></span></div>
           <div class="cb"><span class="cs">Reports repeat the same steps, so I built a tool for them. See what each step does, who checks it, and what I decide.</span><span class="cm"><span>AI agents</span><span>Python</span><span>SQL</span><span>Power BI</span></span><span class="cgo">Read the story</span></div>
         </a>
       </div>
             <h3 class="group-title proj-more-title">Personal projects</h3>
       <div class="proj-grid">
         <a class="proj-card" style="--cc:#1E473C" href="formulette.html">
-          <div class="ci"><img src="assets/cover-formulette.jpg" alt="" loading="lazy"><span class="cnum">03</span><span class="ccap"><span class="ck">Data study · open data</span><span class="ct">Formulette by Linh (Chloe)</span></span></div>
+          <div class="ci"><img src="assets/cover-formulette.jpg" alt="" loading="lazy"><span class="cnum">04</span><span class="ccap"><span class="ck">Data study · open data</span><span class="ct">Formulette by Linh (Chloe)</span></span></div>
           <div class="cb"><span class="cs">€19 on the shelf, about €2.32 of ingredients. A tool that costs a cosmetic backwards from its INCI list and compares it with the market.</span><span class="cm"><span>Python</span><span>SQL</span><span>Open data</span></span><span class="cgo">Read the story</span></div>
         </a><a class="proj-card" style="--cc:#3A2340" href="formulette-lab.html">
-          <div class="ci"><img src="assets/cover-lab.jpg" alt="" loading="lazy"><span class="cnum">04</span><span class="ccap"><span class="ck">Six AI agents</span><span class="ct">Formulette Lab</span></span></div>
+          <div class="ci"><img src="assets/cover-lab.jpg" alt="" loading="lazy"><span class="cnum">05</span><span class="ccap"><span class="ck">Six AI agents</span><span class="ct">Formulette Lab</span></span></div>
           <div class="cb"><span class="cs">My old minilab, run like a one-person R&amp;D business: six AI agents take one formula from first search to costing and label.</span><span class="cm"><span>AI agents</span><span>Costing</span><span>EU compliance</span></span><span class="cgo">Read the story</span></div>
         </a><a class="proj-card" style="--cc:#3B5230" href="#projects/vocab" data-key="vocab">
-          <div class="ci"><img src="assets/image-d68f6837e0.jpg" alt="" loading="lazy"><span class="cnum">05</span><span class="ccap"><span class="ck">Study app</span><span class="ct">Finnish Vocabulary App</span></span></div>
+          <div class="ci"><img src="assets/image-d68f6837e0.jpg" alt="" loading="lazy"><span class="cnum">06</span><span class="ccap"><span class="ck">Study app</span><span class="ct">Finnish Vocabulary App</span></span></div>
           <div class="cb"><span class="cs">The study app I built for my Finnish course: words, dialogues, oral test and grammar. I use it every day.</span><span class="cm"><span>Live app</span><span>Vercel</span></span><span class="cgo">View project</span></div>
         </a>
       </div>
 <h3 class="group-title proj-more-title">Dashboards</h3>
       <div class="proj-grid">
         <a class="proj-card" style="--cc:#22303F" href="#projects/rem" data-key="rem">
-          <div class="ci"><img src="assets/cover-rem.jpg" alt="" loading="lazy"><span class="cnum">06</span><span class="ccap"><span class="ck">Power BI · AI agents · December 2026</span><span class="ct">Remittance Dashboard</span></span></div>
+          <div class="ci"><img src="assets/cover-rem.jpg" alt="" loading="lazy"><span class="cnum">07</span><span class="ccap"><span class="ck">Power BI · AI agents · December 2026</span><span class="ct">Remittance Dashboard</span></span></div>
           <div class="cb"><span class="cs">$200 sent home, $7.14 lost on the way. Built from raw data with AI agents in my own tool, Clarilytics, with every step checked.</span><span class="cm"><span>Power BI</span><span>SQL</span><span>Made with Clarilytics</span></span><span class="cgo">View project</span></div>
         </a><a class="proj-card" style="--cc:#2C1F2A" href="#projects/pbi" data-key="pbi">
-          <div class="ci"><img src="assets/image-23ab9ba1cb.jpg" alt="" loading="lazy"><span class="cnum">07</span><span class="ccap"><span class="ck">Power BI · October 2026</span><span class="ct">Sales Dashboard</span></span></div>
+          <div class="ci"><img src="assets/image-23ab9ba1cb.jpg" alt="" loading="lazy"><span class="cnum">08</span><span class="ccap"><span class="ck">Power BI · October 2026</span><span class="ct">Sales Dashboard</span></span></div>
           <div class="cb"><span class="cs">Orders held steady but profit almost halved. I traced it to two separate causes and what to do about each.</span><span class="cm"><span>Power BI</span><span>DAX</span><span>Root-cause analysis</span></span><span class="cgo">View project</span></div>
         </a><a class="proj-card" style="--cc:#34405A" href="#projects/lead" data-key="lead">
-          <div class="ci"><img src="assets/image-66a7e60c62.jpg" alt="" loading="lazy"><span class="cnum">08</span><span class="ccap"><span class="ck">Side project · September 2026</span><span class="ct">Real-Estate Lead Dashboard</span></span></div>
+          <div class="ci"><img src="assets/image-66a7e60c62.jpg" alt="" loading="lazy"><span class="cnum">09</span><span class="ccap"><span class="ck">Side project · September 2026</span><span class="ct">Real-Estate Lead Dashboard</span></span></div>
           <div class="cb"><span class="cs">Pulls enquiries from several property websites into one view, so a realtor sees which listings and leads need attention.</span><span class="cm"><span>Interactive demo</span><span>Vercel</span></span><span class="cgo">View project</span></div>
         </a>
       </div>
@@ -1297,7 +1300,7 @@
 
 
       <article class="project proj-item" id="p-rem" data-key="rem">
-        <span class="project-index">Project 06 · December 2026</span>
+        <span class="project-index">Project 07 · December 2026</span>
         <h3 class="project-title">$200 sent home. $7.14 lost on the way.</h3>
         <div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">World Bank data</span><span class="tag plum">Made with Clarilytics</span></div>
         <p class="pbi-q">A family member abroad sends $200 home. How much is lost on the way, and why?</p>
@@ -1365,7 +1368,7 @@
       </article>
 
       <article class="project proj-item" id="p-pbi" data-key="pbi">
-        <span class="project-index">Project 07 · October 2026</span>
+        <span class="project-index">Project 08 · October 2026</span>
         <h3 class="project-title">Power BI Sales Dashboard: Why Profit Fell</h3>
         <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data cleaning</span><span class="tag plum">Root-cause analysis</span></div>
         <p class="pbi-q">Orders held steady from July. So why did profit almost halve?</p>
@@ -1446,7 +1449,7 @@
       <article class="project proj-item" id="p-lead" data-key="lead">
         <div class="project-top">
           <div>
-            <span class="project-index">Project 08 · September 2026</span>
+            <span class="project-index">Project 09 · September 2026</span>
             <h3 class="project-title">Real-Estate Lead Dashboard</h3>
             <div class="tags"><span class="tag">Interactive demo</span><span class="tag soon">Hosted on Vercel</span><span class="tag soon">Side project · in progress</span></div>
             <p>A side project I'm building for a friend who works as a lead realtor, to help him run his listings and leads in one place.</p>
@@ -1477,7 +1480,7 @@
       </article>
 
       <article class="project hobby proj-item" id="p-vocab" data-key="vocab">
-        <span class="project-index">Project 05 · Personal project</span>
+        <span class="project-index">Project 06 · Personal project</span>
         <div class="project-top">
           <div>
             <h3 class="project-title">Finnish Vocabulary App</h3>
